@@ -12,32 +12,32 @@ export default function ProgressBar({
   color = 'blue'
 }: ProgressBarProps) {
   const colorClasses = {
-    blue: 'bg-blue-600',
-    green: 'bg-green-600',
-    yellow: 'bg-yellow-600',
-    red: 'bg-red-600'
+    blue: 'bg-poster',
+    green: 'bg-signal',
+    yellow: 'bg-butter',
+    red: 'bg-oxblood'
   };
 
   const bgColorClasses = {
-    blue: 'bg-blue-100',
-    green: 'bg-green-100',
-    yellow: 'bg-yellow-100',
-    red: 'bg-red-100'
+    blue: 'bg-[#E4ECFB]',
+    green: 'bg-[#E7F7F0]',
+    yellow: 'bg-[#FDECC8]',
+    red: 'bg-[#FDECEC]'
   };
 
   return (
     <div className="w-full">
       {(label || showPercentage) && (
         <div className="flex items-center justify-between mb-2">
-          {label && <span className="text-sm font-medium text-gray-700">{label}</span>}
+          {label && <span className="text-sm font-medium font-body text-ink">{label}</span>}
           {showPercentage && (
-            <span className="text-sm font-semibold text-gray-900">{Math.round(percentage)}%</span>
+            <span className="text-sm font-semibold font-mono text-ink">{Math.round(percentage)}%</span>
           )}
         </div>
       )}
-      <div className={`w-full h-2.5 rounded-full overflow-hidden ${bgColorClasses[color]}`}>
+      <div className={`w-full h-3 rounded-none border-2 border-ink overflow-hidden ${bgColorClasses[color]}`}>
         <div
-          className={`h-full ${colorClasses[color]} transition-all duration-500 ease-out rounded-full`}
+          className={`h-full ${colorClasses[color]} transition-all duration-500 ease-out rounded-none`}
           style={{ width: `${Math.min(100, Math.max(0, percentage))}%` }}
         />
       </div>

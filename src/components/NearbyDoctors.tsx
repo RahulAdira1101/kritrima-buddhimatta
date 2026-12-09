@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { MapPin, Navigation, Loader2, Building, Building2, Stethoscope, AlertTriangle, ExternalLink, RefreshCw } from 'lucide-react';
+import { MapPin, Navigation, Loader2, Building, Building2, Stethoscope, AlertTriangle, ExternalLink, RefreshCw, ChevronDown, ChevronUp } from 'lucide-react';
 
 interface NearbyFacility {
   id: number;
@@ -103,14 +103,14 @@ function parseElement(el: any, userLat: number, userLon: number): NearbyFacility
 }
 
 const FACILITY_CONFIG = {
-  hospital: { icon: Building, label: 'Hospital', color: 'text-red-600', bg: 'bg-red-50', border: 'border-red-100' },
-  clinic: { icon: Building2, label: 'Clinic', color: 'text-blue-600', bg: 'bg-blue-50', border: 'border-blue-100' },
-  doctors: { icon: Stethoscope, label: "Doctor's Office", color: 'text-green-600', bg: 'bg-green-50', border: 'border-green-100' },
-  health_centre: { icon: Building2, label: 'Health Centre', color: 'text-purple-600', bg: 'bg-purple-50', border: 'border-purple-100' },
+  hospital: { icon: Building, label: 'Hospital', color: 'text-brand-navy', bg: 'bg-brand-coral/10', border: 'border-brand-coral/30' },
+  clinic: { icon: Building2, label: 'Clinic', color: 'text-clinical-primary-deep', bg: 'bg-clinical-primary/10', border: 'border-clinical-primary/30' },
+  doctors: { icon: Stethoscope, label: "Doctor's Office", color: 'text-clinical-teal-deep', bg: 'bg-clinical-teal/10', border: 'border-clinical-teal/30' },
+  health_centre: { icon: Building2, label: 'Health Centre', color: 'text-brand-violet', bg: 'bg-brand-violet/10', border: 'border-brand-violet/30' },
 };
 
-const URBAN_RADIUS = 10000;
-const RURAL_RADIUS = 30000;
+const URBAN_RADIUS = 60000;
+const RURAL_RADIUS = 80000;
 const RURAL_THRESHOLD_KM = 10;
 
 export default function NearbyDoctors({ specialties }: NearbyDoctorsProps) {
@@ -120,6 +120,7 @@ export default function NearbyDoctors({ specialties }: NearbyDoctorsProps) {
   const [errorMsg, setErrorMsg] = useState('');
   const [userLocation, setUserLocation] = useState<{ lat: number; lon: number } | null>(null);
   const [locationName, setLocationName] = useState('');
+  const [collapsed, setCollapsed] = useState(true);
 
   const findNearby = () => {
     setState('requesting');
@@ -197,61 +198,77 @@ export default function NearbyDoctors({ specialties }: NearbyDoctorsProps) {
     `https://www.google.com/maps/dir/?api=1&destination=${f.lat},${f.lon}`;
 
   return (
-    <div className="mt-8 border-t border-gray-100 pt-6">
+    <div className="clinical-modal mt-8 border-t-2 border-clinical-ink pt-6">
       <div className="flex items-center gap-2 mb-4">
-        <MapPin className="w-5 h-5 text-indigo-500" />
-        <h3 className="text-base font-semibold text-gray-900">Nearby Clinics & Hospitals</h3>
-        {userLocation && (
+        <button
+          type="button"
+          onClick={() => setCollapsed(v => !v)}
+          data-testid="button-toggle-nearby-clinics"
+          className="flex flex-1 items-center gap-2 text-left"
+          aria-expanded={!collapsed}
+        >
+          <MapPin className="w-5 h-5 text-clinical-primary" />
+          <h3 className="modal-title text-base">Nearby Clinics & Hospitals</h3>
+        </button>
+        {userLocation && !collapsed && (
           <button
             onClick={findNearby}
-            className="ml-auto text-xs text-indigo-600 hover:text-indigo-800 flex items-center gap-1"
+            className="text-xs text-clinical-primary hover:text-clinical-normal-deep flex items-center gap-1"
           >
             <RefreshCw className="w-3 h-3" /> Refresh
           </button>
         )}
+        <button
+          type="button"
+          onClick={() => setCollapsed(v => !v)}
+          aria-label={collapsed ? 'Expand section' : 'Collapse section'}
+          className="text-clinical-muted hover:text-clinical-ink flex-shrink-0"
+        >
+          {collapsed ? <ChevronDown className="w-4 h-4" /> : <ChevronUp className="w-4 h-4" />}
+        </button>
       </div>
 
-      {state === 'idle' && (
-        <div className="bg-gradient-to-r from-indigo-50 to-blue-50 rounded-xl border border-indigo-100 p-5 text-center">
-          <div className="w-14 h-14 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-3">
-            <Navigation className="w-7 h-7 text-indigo-600" />
+      {!collapsed && state === 'idle' && (
+        <div className="modal-info p-5 text-center">
+          <div className="w-14 h-14 border border-clinical-primary bg-clinical-surface flex items-center justify-center mx-auto mb-3">
+            <Navigation className="w-7 h-7 text-clinical-primary" />
           </div>
-          <p className="text-gray-700 font-medium mb-1">Find Doctors Near You</p>
-          <p className="text-gray-500 text-sm mb-4">
-            We'll show all {specialties.length > 0 ? specialties.join(' & ') + ' ' : ''}healthcare facilities within 5–10 km of your location
+          <p className="text-clinical-muted font-medium mb-1">Find Doctors Near You</p>
+          <p className="text-clinical-muted text-sm mb-4">
+            We'll show all {specialties.length > 0 ? specialties.join(' & ') + ' ' : ''}healthcare facilities within 55–60 km of your location
           </p>
           <button
             data-testid="button-find-nearby"
             onClick={findNearby}
-            className="inline-flex items-center gap-2 px-6 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl font-medium text-sm transition-colors"
+            className="inline-flex items-center gap-2 rounded-xl bg-clinical-primary-deep px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-clinical-primary"
           >
             <MapPin className="w-4 h-4" />
             Use My Location
           </button>
-          <p className="text-xs text-gray-400 mt-2">Uses OpenStreetMap data · Your location is never stored</p>
+          <p className="text-xs text-clinical-muted mt-2">Uses OpenStreetMap data · Your location is never stored</p>
         </div>
       )}
 
       {(state === 'requesting' || state === 'searching') && (
         <div className="flex flex-col items-center justify-center py-10 text-center">
-          <Loader2 className="w-8 h-8 text-indigo-500 animate-spin mb-3" />
-          <p className="text-gray-700 font-medium">
+          <Loader2 className="w-8 h-8 text-clinical-primary animate-spin mb-3" />
+          <p className="text-clinical-muted font-medium">
             {state === 'requesting' ? 'Requesting location access...' : 'Searching for nearby facilities...'}
           </p>
-          <p className="text-gray-400 text-sm mt-1">
-            {state === 'searching' ? 'Scanning 10 km radius on OpenStreetMap' : 'Please allow access in the browser prompt'}
+          <p className="text-clinical-muted text-sm mt-1">
+            {state === 'searching' ? 'Scanning 60 km radius on OpenStreetMap' : 'Please allow access in the browser prompt'}
           </p>
         </div>
       )}
 
       {state === 'error' && (
-        <div className="flex items-start gap-3 p-4 bg-red-50 border border-red-200 rounded-xl">
-          <AlertTriangle className="w-5 h-5 text-red-500 flex-shrink-0 mt-0.5" />
+          <div className="modal-danger flex items-start gap-3 p-4">
+            <AlertTriangle className="w-5 h-5 flex-shrink-0 mt-0.5" />
           <div>
-            <p className="text-red-700 text-sm font-medium">{errorMsg}</p>
+            <p className="text-clinical-urgent-deep text-sm font-medium">{errorMsg}</p>
             <button
               onClick={() => setState('idle')}
-              className="text-red-600 underline text-xs mt-1"
+              className="text-clinical-urgent-deep underline text-xs mt-1"
             >
               Try again
             </button>
@@ -261,24 +278,24 @@ export default function NearbyDoctors({ specialties }: NearbyDoctorsProps) {
 
       {state === 'done' && (
         <div className="space-y-3">
-          <div className="flex items-center gap-2 text-sm text-gray-500 mb-3">
-            <MapPin className="w-4 h-4 text-indigo-400" />
+          <div className="flex items-center gap-2 text-sm text-clinical-muted mb-3">
+            <MapPin className="w-4 h-4 text-clinical-primary" />
             <span>
               {locationName
                 ? `Your location: ${locationName}`
                 : `Lat ${userLocation?.lat?.toFixed(4)}, Lon ${userLocation?.lon?.toFixed(4)}`}
             </span>
-            <span className="text-gray-300">·</span>
+            <span className="text-clinical-border-strong">·</span>
             <span>{facilities.length} facilit{facilities.length !== 1 ? 'ies' : 'y'} found</span>
           </div>
 
           {isRural && (
-            <div className="flex items-start gap-3 p-4 bg-amber-50 border border-amber-200 rounded-xl mb-3">
-              <AlertTriangle className="w-5 h-5 text-amber-500 flex-shrink-0 mt-0.5" />
+            <div className="modal-note flex items-start gap-3 p-4 mb-3">
+              <AlertTriangle className="w-5 h-5 text-clinical-monitor-deep flex-shrink-0 mt-0.5" />
               <div>
-                <p className="text-amber-800 font-semibold text-sm">Rural Area Detected</p>
-                <p className="text-amber-700 text-sm mt-0.5">
-                  No facilities found within 10 km. Showing results within 30 km.
+                <p className="text-clinical-monitor-deep font-semibold text-sm">Rural Area Detected</p>
+                <p className="text-clinical-monitor-deep text-sm mt-0.5">
+                  No facilities found within 60 km. Showing results within 80 km.
                   We recommend visiting the nearest hospital listed below for your specialist needs.
                 </p>
               </div>
@@ -286,7 +303,7 @@ export default function NearbyDoctors({ specialties }: NearbyDoctorsProps) {
           )}
 
           {facilities.length === 0 ? (
-            <div className="text-center py-8 text-gray-400">
+            <div className="text-center py-8 text-clinical-muted">
               <Building2 className="w-8 h-8 mx-auto mb-2 opacity-40" />
               <p className="text-sm">No healthcare facilities found in your area.</p>
               <p className="text-xs mt-1">Try searching Google Maps for "{specialties[0] || 'doctor'} near me"</p>
@@ -300,25 +317,25 @@ export default function NearbyDoctors({ specialties }: NearbyDoctorsProps) {
                 <div
                   key={f.id}
                   data-testid={`card-nearby-${f.id}`}
-                  className={`rounded-xl border p-4 transition-all hover:shadow-sm ${
+                  className={`modal-card p-4 transition-all hover:shadow-sm ${
                     isNearestHospital
-                      ? 'bg-amber-50 border-amber-200 ring-1 ring-amber-300'
+                      ? 'bg-clinical-monitor/10 border-clinical-monitor/30 ring-1 ring-clinical-monitor/40'
                       : `${config.bg} ${config.border}`
                   }`}
                 >
                   <div className="flex items-start gap-3">
                     <div className={`w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 ${
-                      isNearestHospital ? 'bg-amber-200' : 'bg-white'
+                      isNearestHospital ? 'bg-clinical-monitor/20' : 'bg-clinical-surface'
                     }`}>
-                      <Icon className={`w-5 h-5 ${isNearestHospital ? 'text-amber-700' : config.color}`} />
+                      <Icon className={`w-5 h-5 ${isNearestHospital ? 'text-clinical-monitor-deep' : config.color}`} />
                     </div>
                     <div className="flex-1 min-w-0">
                       <div className="flex items-start justify-between gap-2">
                         <div className="flex-1">
                           <div className="flex items-center gap-2 flex-wrap">
-                            <p className="text-sm font-semibold text-gray-900">{f.name}</p>
+                            <p className="text-sm font-semibold text-clinical-ink">{f.name}</p>
                             {isNearestHospital && (
-                              <span className="text-[10px] font-bold text-amber-700 bg-amber-200 px-2 py-0.5 rounded-full">
+                              <span className="text-[10px] font-bold text-clinical-monitor-deep bg-clinical-monitor/20 px-2 py-0.5 rounded-full">
                                 NEAREST HOSPITAL
                               </span>
                             )}
@@ -326,7 +343,7 @@ export default function NearbyDoctors({ specialties }: NearbyDoctorsProps) {
                           <div className="flex items-center gap-2 mt-0.5 flex-wrap">
                             <span className={`text-xs font-medium ${config.color}`}>{config.label}</span>
                             {f.emergency === 'yes' && (
-                              <span className="text-xs text-red-600 bg-red-50 px-1.5 py-0.5 rounded-full border border-red-100">
+                              <span className="text-xs text-clinical-urgent-deep bg-clinical-urgent/10 px-1.5 py-0.5 rounded-full border border-clinical-urgent/30">
                                 Emergency
                               </span>
                             )}
@@ -335,25 +352,25 @@ export default function NearbyDoctors({ specialties }: NearbyDoctorsProps) {
                         <div className="flex-shrink-0 text-right">
                           <span className={`inline-block text-xs font-bold px-2.5 py-1 rounded-full ${
                             f.distance < 3
-                              ? 'bg-green-100 text-green-700'
+                              ? 'bg-clinical-teal/10 text-clinical-teal-deep'
                               : f.distance < RURAL_THRESHOLD_KM
-                              ? 'bg-blue-100 text-blue-700'
-                              : 'bg-orange-100 text-orange-700'
+                              ? 'bg-clinical-primary/10 text-clinical-primary-deep'
+                              : 'bg-clinical-monitor/10 text-clinical-monitor-deep'
                           }`}>
                             {f.distance < 1 ? `${Math.round(f.distance * 1000)} m` : `${f.distance.toFixed(1)} km`}
                           </span>
                         </div>
                       </div>
                       {f.address && (
-                        <p className="text-xs text-gray-500 mt-1 truncate">{f.address}</p>
+                        <p className="text-xs text-clinical-muted mt-1 truncate">{f.address}</p>
                       )}
                       {f.phone && (
-                        <a href={`tel:${f.phone}`} className="text-xs text-indigo-600 hover:underline mt-0.5 block">
+                        <a href={`tel:${f.phone}`} className="text-xs text-clinical-primary-deep hover:underline mt-0.5 block">
                           📞 {f.phone}
                         </a>
                       )}
                       {f.openingHours && (
-                        <p className="text-xs text-gray-400 mt-0.5">🕐 {f.openingHours}</p>
+                        <p className="text-xs text-clinical-muted mt-0.5">🕐 {f.openingHours}</p>
                       )}
                     </div>
                   </div>
@@ -363,7 +380,7 @@ export default function NearbyDoctors({ specialties }: NearbyDoctorsProps) {
                       target="_blank"
                       rel="noopener noreferrer"
                       data-testid={`link-directions-${f.id}`}
-                      className="flex items-center gap-1.5 text-xs font-medium text-indigo-600 hover:text-indigo-800 bg-white border border-indigo-200 hover:border-indigo-300 px-3 py-1.5 rounded-lg transition-colors"
+                      className="modal-secondary flex items-center gap-1.5 text-xs px-3 py-1.5 transition-colors"
                     >
                       <Navigation className="w-3.5 h-3.5" />
                       Get Directions
@@ -373,7 +390,7 @@ export default function NearbyDoctors({ specialties }: NearbyDoctorsProps) {
                         href={f.website.startsWith('http') ? f.website : `https://${f.website}`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex items-center gap-1.5 text-xs font-medium text-gray-600 hover:text-gray-800 bg-white border border-gray-200 hover:border-gray-300 px-3 py-1.5 rounded-lg transition-colors"
+                        className="modal-secondary flex items-center gap-1.5 text-xs px-3 py-1.5 transition-colors"
                       >
                         <ExternalLink className="w-3 h-3" />
                         Website
@@ -385,7 +402,7 @@ export default function NearbyDoctors({ specialties }: NearbyDoctorsProps) {
             })
           )}
 
-          <p className="text-xs text-gray-400 text-center pt-2">
+          <p className="text-xs text-clinical-muted text-center pt-2">
             Data from OpenStreetMap contributors · Distances are approximate straight-line
           </p>
         </div>

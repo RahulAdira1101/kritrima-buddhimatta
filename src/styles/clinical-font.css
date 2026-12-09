@@ -1,0 +1,9 @@
+/* The clinical UI now uses the brand type system (Georgia / Calibri /
+ * Consolas, with Gelasio / Carlito / Inconsolata as the metric-compatible
+ * substitutes), which index.html loads once for the whole app — the landing
+ * page and the post-login screens render the same three faces, so there is
+ * no separate post-login family to request here.
+ *
+ * The file is kept as the single place that owns clinical-font loading, so a
+ * future clinical-only face has one obvious home (and so the screens that
+ * import it do not all need editing). It intentionally has no @import. */

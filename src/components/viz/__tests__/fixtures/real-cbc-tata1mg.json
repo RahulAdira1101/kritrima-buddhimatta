@@ -1,0 +1,628 @@
+[
+  {
+    "id": "1",
+    "parameter": "Hemoglobin",
+    "value": "13.8 g/dL",
+    "normalRange": "11.5 - 15.5 g/dL",
+    "status": "normal",
+    "explanation": "Hemoglobin is within the normal range, indicating adequate oxygen-carrying capacity.",
+    "cause": "Normal production of red blood cells in the bone marrow.",
+    "precautions": [
+      "Maintain balanced diet",
+      "Stay hydrated",
+      "Avoid excessive blood loss"
+    ],
+    "diet": [
+      "Iron‑rich foods (spinach, lentils)",
+      "Vitamin C to enhance iron absorption",
+      "Adequate protein"
+    ],
+    "risks": [
+      "Anemia if levels drop",
+      "Fatigue",
+      "Reduced exercise tolerance"
+    ],
+    "futureAnalysis": "Continue routine monitoring; no immediate concerns.",
+    "severityTag": "optimal",
+    "band": "normal"
+  },
+  {
+    "id": "2",
+    "parameter": "RBC Count",
+    "value": "4.88 10^6/cu.mm",
+    "normalRange": "4.0 - 5.2 10^6/cu.mm",
+    "status": "normal",
+    "explanation": "Red blood cell count is normal, supporting adequate oxygen delivery.",
+    "cause": "Normal erythropoiesis.",
+    "precautions": [
+      "Regular health check‑ups",
+      "Avoid smoking",
+      "Stay active"
+    ],
+    "diet": [
+      "Foods rich in iron and B12",
+      "Folate‑containing vegetables",
+      "Whole grains"
+    ],
+    "risks": [
+      "Anemia if count falls",
+      "Reduced stamina",
+      "Potential underlying disease"
+    ],
+    "futureAnalysis": "Stable; re‑evaluate at next annual exam.",
+    "severityTag": "normal",
+    "band": "normal"
+  },
+  {
+    "id": "3",
+    "parameter": "Hematocrit (PCV)",
+    "value": "40.9 %",
+    "normalRange": "35 - 45 %",
+    "status": "normal",
+    "explanation": "Hematocrit is within expected limits, reflecting proper proportion of red cells in blood.",
+    "cause": "Normal plasma and cell volume balance.",
+    "precautions": [
+      "Maintain hydration",
+      "Balanced nutrition",
+      "Avoid dehydration"
+    ],
+    "diet": [
+      "Iron‑rich meals",
+      "Vitamin B12 sources",
+      "Hydrating fluids"
+    ],
+    "risks": [
+      "Dehydration‑related concentration",
+      "Anemia if low",
+      "Polycythemia if high"
+    ],
+    "futureAnalysis": "No action needed; routine follow‑up recommended.",
+    "severityTag": "optimal",
+    "band": "normal"
+  },
+  {
+    "id": "4",
+    "parameter": "Mean Corpuscular Volume (MCV)",
+    "value": "83.8 fL",
+    "normalRange": "80 - 100 fL",
+    "status": "normal",
+    "explanation": "MCV is normal, indicating average red cell size is appropriate.",
+    "cause": "Normal red cell maturation.",
+    "precautions": [
+      "Balanced diet",
+      "Regular labs",
+      "Avoid alcohol excess"
+    ],
+    "diet": [
+      "Folate‑rich foods",
+      "Vitamin B12 sources",
+      "Adequate protein"
+    ],
+    "risks": [
+      "Macro‑ or micro‑cytosis if altered",
+      "Underlying anemia",
+      "Nutrient deficiencies"
+    ],
+    "futureAnalysis": "Stable; monitor if symptoms develop.",
+    "severityTag": "normal",
+    "band": "normal"
+  },
+  {
+    "id": "5",
+    "parameter": "Mean Corpuscular Hemoglobin (MCH)",
+    "value": "28.3 pg",
+    "normalRange": "27 - 32 pg",
+    "status": "normal",
+    "explanation": "MCH is within normal limits, showing normal hemoglobin content per red cell.",
+    "cause": "Adequate hemoglobin synthesis.",
+    "precautions": [
+      "Iron intake",
+      "Vitamin supplementation if needed",
+      "Regular check‑ups"
+    ],
+    "diet": [
+      "Red meat or legumes",
+      "Vitamin C",
+      "Leafy greens"
+    ],
+    "risks": [
+      "Anemia if low",
+      "Polycythemia if high",
+      "Fatigue"
+    ],
+    "futureAnalysis": "No concerns at present.",
+    "severityTag": "optimal",
+    "band": "normal"
+  },
+  {
+    "id": "6",
+    "parameter": "Mean Corpuscular Hemoglobin Concentration (MCHC)",
+    "value": "33.7 g/dL",
+    "normalRange": "32 - 36 g/dL",
+    "status": "normal",
+    "explanation": "MCHC is normal, reflecting proper hemoglobin concentration within red cells.",
+    "cause": "Normal hemoglobin packing.",
+    "precautions": [
+      "Avoid iron deficiency",
+      "Regular labs",
+      "Stay hydrated"
+    ],
+    "diet": [
+      "Iron‑rich foods",
+      "Vitamin B6",
+      "Citrus fruits"
+    ],
+    "risks": [
+      "Hypochromic anemia if low",
+      "Cellular dysfunction",
+      "Weakness"
+    ],
+    "futureAnalysis": "Continue routine monitoring.",
+    "severityTag": "optimal",
+    "band": "normal"
+  },
+  {
+    "id": "7",
+    "parameter": "Red Cell Distribution Width (RDW-CV)",
+    "value": "13.1 %",
+    "normalRange": "11.5 - 14.5 %",
+    "status": "normal",
+    "explanation": "RDW is normal, indicating uniform red cell size distribution.",
+    "cause": "Consistent erythropoiesis.",
+    "precautions": [
+      "Balanced nutrition",
+      "Regular blood work",
+      "Avoid chronic illness"
+    ],
+    "diet": [
+      "Varied diet with iron and folate",
+      "Whole grains",
+      "Dairy or fortified alternatives"
+    ],
+    "risks": [
+      "Anisocytosis if elevated",
+      "Underlying anemia",
+      "Cardiovascular risk"
+    ],
+    "futureAnalysis": "Stable; no immediate action.",
+    "severityTag": "optimal",
+    "band": "normal"
+  },
+  {
+    "id": "8",
+    "parameter": "Total Leucocyte Count (TLC)",
+    "value": "9.48 10^3/uL",
+    "normalRange": "4.7 - 12.2 10^3/uL",
+    "status": "normal",
+    "explanation": "Total white blood cell count is normal, suggesting no acute infection or major immune disorder.",
+    "cause": "Normal bone marrow activity.",
+    "precautions": [
+      "Hand hygiene",
+      "Vaccinations",
+      "Avoid exposure to infections"
+    ],
+    "diet": [
+      "Vitamin C rich foods",
+      "Probiotic yogurt",
+      "Zinc sources"
+    ],
+    "risks": [
+      "Infection if lowered",
+      "Inflammation if raised",
+      "Immune dysfunction"
+    ],
+    "futureAnalysis": "No concerns; repeat if symptomatic.",
+    "severityTag": "average",
+    "band": "normal"
+  },
+  {
+    "id": "9",
+    "parameter": "Neutrophils",
+    "value": "74.6 %",
+    "normalRange": "37 - 70 %",
+    "status": "warning",
+    "explanation": "Neutrophil percentage is slightly elevated, which may indicate a mild bacterial infection or stress response.",
+    "cause": "Possible recent infection, inflammation, or physiological stress.",
+    "precautions": [
+      "Monitor for fever or sore throat",
+      "Maintain good hygiene",
+      "Seek medical review if symptoms persist"
+    ],
+    "diet": [
+      "Protein‑rich foods",
+      "Vitamin C",
+      "Omega‑3 fatty acids"
+    ],
+    "risks": [
+      "Progression to bacterial infection",
+      "Inflammatory complications",
+      "Potential tissue damage"
+    ],
+    "futureAnalysis": "Re‑evaluate if clinical signs appear; otherwise likely transient.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "10",
+    "parameter": "Lymphocytes",
+    "value": "16.8 %",
+    "normalRange": "22 - 55 %",
+    "status": "warning",
+    "explanation": "Lymphocyte percentage is below normal, which can occur after viral infections or stress.",
+    "cause": "Recent viral illness, corticosteroid use, or acute stress may suppress lymphocytes.",
+    "precautions": [
+      "Adequate rest",
+      "Avoid crowded places",
+      "Monitor for recurrent infections"
+    ],
+    "diet": [
+      "Foods rich in vitamin A (carrots)",
+      "Zinc (nuts, seeds)",
+      "Probiotic foods"
+    ],
+    "risks": [
+      "Increased susceptibility to infections",
+      "Delayed immune recovery",
+      "Potential chronic fatigue"
+    ],
+    "futureAnalysis": "Follow‑up if low counts persist; otherwise may normalize.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "11",
+    "parameter": "Monocytes",
+    "value": "8.2 %",
+    "normalRange": "2 - 10 %",
+    "status": "normal",
+    "explanation": "Monocyte level is within normal limits, indicating normal immune surveillance.",
+    "cause": "Normal bone marrow output.",
+    "precautions": [
+      "Balanced diet",
+      "Regular exercise",
+      "Avoid chronic inflammation"
+    ],
+    "diet": [
+      "Omega‑3 rich fish",
+      "Leafy greens",
+      "Legumes"
+    ],
+    "risks": [
+      "Infection if low",
+      "Chronic inflammation if high",
+      "Autoimmune issues"
+    ],
+    "futureAnalysis": "Stable; no action needed.",
+    "severityTag": "average",
+    "band": "normal"
+  },
+  {
+    "id": "12",
+    "parameter": "Eosinophils",
+    "value": "0.2 %",
+    "normalRange": "1 - 8 %",
+    "status": "warning",
+    "explanation": "Eosinophil percentage is low, which is generally not concerning but may reflect reduced allergic response or recent steroid exposure. This is only marginally outside the reference range.",
+    "cause": "Possible recent corticosteroid use or lack of allergic stimulus.",
+    "precautions": [
+      "Avoid unnecessary steroid use",
+      "Monitor for allergic symptoms",
+      "Regular health checks"
+    ],
+    "diet": [
+      "Vitamin E sources",
+      "Omega‑3 fatty acids",
+      "Fresh fruits"
+    ],
+    "risks": [
+      "May mask allergic conditions",
+      "Potential for unnoticed parasitic infection",
+      "Altered immune regulation"
+    ],
+    "futureAnalysis": "Likely benign; re‑check if clinical picture changes.",
+    "severityTag": "average",
+    "band": "monitor",
+    "contextNote": "This is only marginally outside the reference range."
+  },
+  {
+    "id": "13",
+    "parameter": "Basophils",
+    "value": "0.2 %",
+    "normalRange": "0 - 1 %",
+    "status": "normal",
+    "explanation": "Basophil count is within normal range, indicating no abnormal allergic or inflammatory activity.",
+    "cause": "Normal hematopoiesis.",
+    "precautions": [
+      "Maintain overall health",
+      "Avoid known allergens",
+      "Regular check‑ups"
+    ],
+    "diet": [
+      "Vitamin C",
+      "Magnesium-rich foods",
+      "Balanced meals"
+    ],
+    "risks": [
+      "Allergic flare if elevated",
+      "Chronic inflammation",
+      "Rare hematologic disorders"
+    ],
+    "futureAnalysis": "No concerns at present.",
+    "severityTag": "average",
+    "band": "normal"
+  },
+  {
+    "id": "14",
+    "parameter": "Absolute Lymphocyte Count",
+    "value": "1.59 10^3/uL",
+    "normalRange": "1.7 - 4.5 10^3/uL",
+    "status": "warning",
+    "explanation": "Absolute lymphocyte count is slightly below the reference range, suggesting possible recent viral infection or stress. This is only marginally outside the reference range.",
+    "cause": "Transient suppression after infection or physiological stress.",
+    "precautions": [
+      "Ensure adequate sleep",
+      "Avoid exposure to sick individuals",
+      "Report persistent fatigue"
+    ],
+    "diet": [
+      "Protein‑rich foods",
+      "Vitamin D fortified products",
+      "B‑complex vitamins"
+    ],
+    "risks": [
+      "Higher infection risk",
+      "Delayed recovery from illness",
+      "Potential for chronic lymphopenia"
+    ],
+    "futureAnalysis": "Re‑assess in a few weeks; likely to normalize.",
+    "severityTag": "average",
+    "band": "monitor",
+    "contextNote": "This is only marginally outside the reference range."
+  },
+  {
+    "id": "15",
+    "parameter": "Absolute Eosinophil Count",
+    "value": "0.02 10^3/uL",
+    "normalRange": "0.1 - 0.6 10^3/uL",
+    "status": "warning",
+    "explanation": "Absolute eosinophil count is low, which is usually not clinically significant but may indicate lack of allergic or parasitic activity.",
+    "cause": "Absence of eosinophil‑stimulating factors or recent steroid exposure.",
+    "precautions": [
+      "Avoid unnecessary steroids",
+      "Monitor for unexplained infections",
+      "Regular health review"
+    ],
+    "diet": [
+      "Foods rich in omega‑3 (flaxseed)",
+      "Vitamin B12 sources",
+      "Fresh vegetables"
+    ],
+    "risks": [
+      "May mask parasitic infection",
+      "Potential immune dysregulation",
+      "Allergy under‑recognition"
+    ],
+    "futureAnalysis": "Likely benign; repeat if symptoms develop.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "16",
+    "parameter": "Platelet Count",
+    "value": "256 10^3/uL",
+    "normalRange": "170 - 450 10^3/uL",
+    "status": "normal",
+    "explanation": "Platelet count is normal, indicating proper clotting function.",
+    "cause": "Normal megakaryocyte activity.",
+    "precautions": [
+      "Avoid trauma",
+      "Maintain balanced diet",
+      "Regular exercise"
+    ],
+    "diet": [
+      "Vitamin K foods (leafy greens)",
+      "Omega‑3 fatty acids",
+      "Adequate protein"
+    ],
+    "risks": [
+      "Bleeding if low",
+      "Thrombosis if high",
+      "Platelet disorders"
+    ],
+    "futureAnalysis": "Stable; routine monitoring sufficient.",
+    "severityTag": "average",
+    "band": "normal"
+  },
+  {
+    "id": "17",
+    "parameter": "Erythrocyte Sedimentation Rate (ESR)",
+    "value": "14 mm/hr",
+    "normalRange": "0 - 20 mm/hr",
+    "status": "normal",
+    "explanation": "ESR is within normal limits, suggesting no significant inflammatory process.",
+    "cause": "Normal plasma protein composition.",
+    "precautions": [
+      "Stay active",
+      "Maintain healthy weight",
+      "Regular medical check‑ups"
+    ],
+    "diet": [
+      "Anti‑inflammatory foods (turmeric)",
+      "Omega‑3 rich fish",
+      "Fruits rich in antioxidants"
+    ],
+    "risks": [
+      "Undetected inflammation if rises",
+      "Cardiovascular risk if elevated",
+      "Autoimmune disease progression"
+    ],
+    "futureAnalysis": "No immediate concerns; repeat if symptoms arise.",
+    "severityTag": "average",
+    "band": "normal"
+  },
+  {
+    "id": "18",
+    "parameter": "C-Reactive Protein (CRP)",
+    "value": "4.30 mg/L",
+    "normalRange": "0 - 3.3 mg/L",
+    "status": "warning",
+    "explanation": "CRP is mildly elevated, indicating a low‑grade inflammatory response or recent infection.",
+    "cause": "Possible minor infection, inflammation, or tissue injury.",
+    "precautions": [
+      "Monitor for fever or pain",
+      "Stay hydrated",
+      "Seek medical advice if symptoms worsen"
+    ],
+    "diet": [
+      "Anti‑inflammatory diet (berries, nuts)",
+      "Limit processed sugars",
+      "Increase omega‑3 intake"
+    ],
+    "risks": [
+      "Progression to overt infection",
+      "Chronic inflammation",
+      "Potential tissue damage"
+    ],
+    "futureAnalysis": "Re‑check in 1‑2 weeks; persistent elevation warrants further evaluation.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "19",
+    "parameter": "Aspartate Transaminase (SGOT/AST)",
+    "value": "18 U/L",
+    "normalRange": "13 - 26 U/L",
+    "status": "normal",
+    "explanation": "AST level is normal, indicating no liver cell injury.",
+    "cause": "Normal hepatic enzyme activity.",
+    "precautions": [
+      "Avoid excessive alcohol",
+      "Maintain healthy weight",
+      "Regular exercise"
+    ],
+    "diet": [
+      "Lean proteins",
+      "Fresh fruits",
+      "Vegetables"
+    ],
+    "risks": [
+      "Liver disease if rises",
+      "Medication‑induced injury",
+      "Metabolic syndrome"
+    ],
+    "futureAnalysis": "No action needed; routine monitoring.",
+    "severityTag": "normal",
+    "band": "normal"
+  },
+  {
+    "id": "20",
+    "parameter": "Alanine Transaminase (SGPT/ALT)",
+    "value": "11 U/L",
+    "normalRange": "9 - 25 U/L",
+    "status": "normal",
+    "explanation": "ALT is within normal range, reflecting healthy liver function.",
+    "cause": "Normal hepatocyte function.",
+    "precautions": [
+      "Limit fatty foods",
+      "Avoid hepatotoxic drugs",
+      "Stay active"
+    ],
+    "diet": [
+      "High‑fiber foods",
+      "Low‑sugar diet",
+      "Adequate hydration"
+    ],
+    "risks": [
+      "Liver inflammation if elevated",
+      "Fatty liver development",
+      "Drug‑induced hepatitis"
+    ],
+    "futureAnalysis": "Stable; continue regular health checks.",
+    "severityTag": "average",
+    "band": "normal"
+  },
+  {
+    "id": "21",
+    "parameter": "Dengue NS1 Antigen",
+    "value": "Negative",
+    "normalRange": "Negative",
+    "status": "normal",
+    "explanation": "No dengue virus antigen detected, ruling out acute dengue infection.",
+    "cause": "Absence of dengue virus in blood.",
+    "precautions": [
+      "Use mosquito protection",
+      "Avoid endemic areas during outbreaks",
+      "Monitor for fever"
+    ],
+    "diet": [
+      "Hydrating fluids",
+      "Light meals",
+      "Vitamin C rich foods"
+    ],
+    "risks": [
+      "Undetected dengue if false negative",
+      "Severe dengue if infection occurs",
+      "Complications from delayed diagnosis"
+    ],
+    "futureAnalysis": "No dengue; retest if febrile illness develops.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "plainHeadline": "Dengue antigen test is negative"
+  },
+  {
+    "id": "22",
+    "parameter": "Malarial Antigen (Plasmodium falciparum)",
+    "value": "Negative",
+    "normalRange": "Negative",
+    "status": "normal",
+    "explanation": "Test negative for P. falciparum, indicating no malaria infection.",
+    "cause": "No parasite detected in blood sample.",
+    "precautions": [
+      "Use insect repellent",
+      "Sleep under nets in endemic zones",
+      "Promptly treat fevers"
+    ],
+    "diet": [
+      "Iron‑rich foods if anemia risk",
+      "Balanced meals",
+      "Adequate fluids"
+    ],
+    "risks": [
+      "Undetected malaria if early",
+      "Severe malaria complications",
+      "Re‑infection"
+    ],
+    "futureAnalysis": "Negative; repeat if travel or symptoms occur.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "plainHeadline": "No malaria antigen detected"
+  },
+  {
+    "id": "23",
+    "parameter": "Malarial Antigen (Plasmodium vivax)",
+    "value": "Negative",
+    "normalRange": "Negative",
+    "status": "normal",
+    "explanation": "Test negative for P. vivax, indicating no infection with this malaria species.",
+    "cause": "Absence of parasite antigens.",
+    "precautions": [
+      "Mosquito bite prevention",
+      "Travel prophylaxis when needed",
+      "Seek care for fever"
+    ],
+    "diet": [
+      "Nutrient‑dense foods",
+      "Hydration",
+      "Vitamin B complex"
+    ],
+    "risks": [
+      "Missed early infection",
+      "Relapse if untreated",
+      "Severe anemia"
+    ],
+    "futureAnalysis": "Negative; monitor if exposure risk persists.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "plainHeadline": "No malaria antigen detected"
+  }
+]

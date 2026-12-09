@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1800" viewBox="0 0 1400 1800">
+  <rect width="100%" height="100%" fill="white"/>
+  <text x="80" y="120" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">Patient Lab Report</text>
+  <text x="80" y="210" font-family="Arial, Helvetica, sans-serif" font-size="30">Name: Jane Doe</text>
+  <text x="80" y="260" font-family="Arial, Helvetica, sans-serif" font-size="30">Date: 2026-09-01</text>
+  <text x="80" y="360" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Results</text>
+  <text x="100" y="450" font-family="Arial, Helvetica, sans-serif" font-size="34">Glucose: 148 mg/dL  (High)</text>
+  <text x="100" y="520" font-family="Arial, Helvetica, sans-serif" font-size="34">Hemoglobin A1c: 7.3%  (High)</text>
+  <text x="100" y="590" font-family="Arial, Helvetica, sans-serif" font-size="34">LDL Cholesterol: 168 mg/dL  (High)</text>
+  <text x="100" y="660" font-family="Arial, Helvetica, sans-serif" font-size="34">Blood Pressure: 146/92 mmHg  (High)</text>
+  <text x="100" y="760" font-family="Arial, Helvetica, sans-serif" font-size="30">Impression: metabolic panel suggests diabetes risk and elevated cardiovascular risk.</text>
+  <rect x="80" y="860" width="1240" height="650" rx="24" fill="#f6fbff" stroke="#b5d8f3" stroke-width="4"/>
+  <text x="120" y="940" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">Follow-up testing</text>
+  <text x="120" y="1000" font-family="Arial, Helvetica, sans-serif" font-size="32">• Repeat fasting glucose</text>
+  <text x="120" y="1060" font-family="Arial, Helvetica, sans-serif" font-size="32">• Repeat HbA1c in 3 months</text>
+  <text x="120" y="1120" font-family="Arial, Helvetica, sans-serif" font-size="32">• Lipid panel</text>
+  <text x="120" y="1180" font-family="Arial, Helvetica, sans-serif" font-size="32">• Blood pressure monitoring</text>
+  <text x="120" y="1260" font-family="Arial, Helvetica, sans-serif" font-size="32">Diagnosis codes: E11.9, E78.5, I10</text>
+  <text x="120" y="1340" font-family="Arial, Helvetica, sans-serif" font-size="30">This is a fictional sample report for testing OCR and upload flow.</text>
+</svg>

@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { FileText, Image as ImageIcon, X } from 'lucide-react';
 import * as pdfjsLib from 'pdfjs-dist';
+import { useDialogFocus } from '../hooks/useDialogFocus';
 
 try {
   if (typeof window !== 'undefined' && pdfjsLib.GlobalWorkerOptions) {
@@ -22,6 +23,7 @@ interface FilePreviewProps {
 export default function FilePreview({ file, fileType, onNext, onClose }: FilePreviewProps) {
   const [previewUrl, setPreviewUrl] = useState<string>('');
   const [pageCount, setPageCount] = useState<number>(1);
+  const dialogRef = useDialogFocus<HTMLDivElement>();
 
   useEffect(() => {
     if (file) {
@@ -52,49 +54,57 @@ export default function FilePreview({ file, fileType, onNext, onClose }: FilePre
   };
 
   return (
-    <div className="fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center z-50 p-4">
-      <div className="bg-white rounded-2xl shadow-2xl max-w-4xl w-full max-h-[90vh] flex flex-col">
-        <div className="flex items-center justify-between p-6 border-b border-gray-200">
+    <div
+      ref={dialogRef}
+      className="editorial-modal editorial-modal-backdrop fixed inset-0 flex items-center justify-center z-50 p-4"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="file-preview-title"
+    >
+      <div className="editorial-modal-panel max-w-4xl w-full max-h-[90vh] flex flex-col">
+        <div className="modal-header flex items-center justify-between p-6">
           <div className="flex items-center gap-3">
             {fileType === 'pdf' ? (
-              <FileText className="w-6 h-6 text-blue-600" />
+              <FileText className="w-6 h-6 text-poster" />
             ) : (
-              <ImageIcon className="w-6 h-6 text-blue-600" />
+              <ImageIcon className="w-6 h-6 text-poster" />
             )}
             <div>
-              <h2 className="text-xl font-semibold text-gray-900">File Preview</h2>
-              <p className="text-sm text-gray-500">Review your uploaded document</p>
+              <h2 className="modal-title text-xl" id="file-preview-title">File Preview</h2>
+              <p className="modal-kicker">Review your uploaded document</p>
             </div>
           </div>
           <button
+            type="button"
             onClick={onClose}
-            className="p-2 hover:bg-gray-100 rounded-full transition-colors"
+            aria-label="Close file preview"
+            className="modal-close p-2 transition-colors"
           >
-            <X className="w-5 h-5 text-gray-600" />
+            <X className="w-5 h-5" />
           </button>
         </div>
 
-        <div className="flex-1 overflow-auto p-6 bg-gray-50">
-          <div className="bg-white rounded-lg shadow-sm p-4 mb-4">
-            <div className="flex items-center justify-between text-sm text-gray-600">
+        <div className="flex-1 overflow-auto p-6 bg-deep">
+          <div className="modal-card p-4 mb-4">
+            <div className="flex items-center justify-between text-sm text-soft">
               <div className="flex items-center gap-4">
-                <span className="font-medium text-gray-900">{file.name}</span>
-                <span className="text-gray-500">{formatFileSize(file.size)}</span>
+                <span className="font-medium text-ink">{file.name}</span>
+                <span className="text-soft">{formatFileSize(file.size)}</span>
               </div>
               {fileType === 'pdf' && (
-                <span className="text-gray-500">
+                <span className="text-soft">
                   {pageCount} {pageCount === 1 ? 'page' : 'pages'}
                 </span>
               )}
             </div>
           </div>
 
-          <div className="flex items-center justify-center min-h-[400px] bg-gray-100 rounded-lg">
+          <div className="modal-card flex items-center justify-center min-h-[400px] bg-concrete">
             {fileType === 'pdf' ? (
               <div className="text-center p-8">
-                <FileText className="w-20 h-20 text-gray-400 mx-auto mb-4" />
-                <p className="text-gray-600 font-medium mb-2">PDF Document Ready</p>
-                <p className="text-sm text-gray-500">
+                <FileText className="w-20 h-20 text-poster mx-auto mb-4" />
+                <p className="text-ink font-medium mb-2">PDF Document Ready</p>
+                <p className="text-sm text-soft">
                   Your {pageCount}-page document is ready for analysis
                 </p>
               </div>
@@ -102,20 +112,20 @@ export default function FilePreview({ file, fileType, onNext, onClose }: FilePre
               <img
                 src={previewUrl}
                 alt="Preview"
-                className="max-w-full max-h-[500px] object-contain rounded-lg shadow-md"
+                className="max-w-full max-h-[500px] object-contain border-2 border-ink shadow-md"
               />
             )}
           </div>
         </div>
 
-        <div className="p-6 border-t border-gray-200 bg-white">
+        <div className="modal-header p-6">
           <div className="flex items-center justify-between">
-            <p className="text-sm text-gray-500">
+            <p className="text-sm text-soft">
               Click next to proceed with your information
             </p>
             <button
               onClick={onNext}
-              className="px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-full transition-colors font-medium shadow-sm hover:shadow-md"
+              className="modal-primary px-8 py-3 transition-colors"
             >
               Next
             </button>

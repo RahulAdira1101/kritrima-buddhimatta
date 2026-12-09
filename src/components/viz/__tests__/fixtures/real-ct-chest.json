@@ -1,0 +1,170 @@
+[
+  {
+    "id": "1",
+    "parameter": "Right Upper Lobe Lung Nodule",
+    "value": "2.1 cm malignant-appearing nodule",
+    "normalRange": "No focal pulmonary nodules",
+    "status": "warning",
+    "explanation": "A solid nodule of this size raises concern for primary lung cancer.",
+    "cause": "Malignant nodules often develop from genetic mutations, smoking, environmental exposures, or prior lung disease.",
+    "precautions": [
+      "Avoid smoking",
+      "Limit exposure to occupational dust",
+      "Seek prompt biopsy"
+    ],
+    "diet": [
+      "Increase antioxidant-rich foods",
+      "Limit processed meats",
+      "Maintain adequate hydration"
+    ],
+    "risks": [
+      "Progression to invasive lung cancer",
+      "Metastasis to other organs",
+      "Reduced lung function"
+    ],
+    "futureAnalysis": "Close radiologic follow\u2011up and tissue diagnosis are essential. Early intervention improves prognosis.",
+    "severityTag": "below_line",
+    "band": "discuss",
+    "plainHeadline": "A suspicious growth found in the right upper lung"
+  },
+  {
+    "id": "2",
+    "parameter": "Mediastinal Lymph Nodes",
+    "value": "Mildly enlarged up to 1.2 cm",
+    "normalRange": "Typically \u22641.0 cm in short axis",
+    "status": "warning",
+    "explanation": "Slight enlargement may represent reactive changes or early spread of disease.",
+    "cause": "Enlargement can result from infection, inflammation, or metastatic involvement from a primary tumor.",
+    "precautions": [
+      "Monitor symptoms such as cough or weight loss",
+      "Report new chest pain",
+      "Follow up imaging as advised"
+    ],
+    "diet": [
+      "Eat a balanced diet rich in fruits and vegetables",
+      "Limit high\u2011sodium foods",
+      "Include omega\u20113 fatty acids"
+    ],
+    "risks": [
+      "Potential progression to nodal metastasis",
+      "Compromise of airway structures",
+      "Impact on immune response"
+    ],
+    "futureAnalysis": "Serial imaging will determine if nodes remain stable or enlarge, guiding further management.",
+    "severityTag": "below_line",
+    "band": "discuss",
+    "plainHeadline": "Mediastinal lymph nodes slightly larger than normal"
+  },
+  {
+    "id": "3",
+    "parameter": "Pleural Space",
+    "value": "No pleural effusion",
+    "normalRange": "Absence of fluid in pleural cavity",
+    "status": "normal",
+    "explanation": "No abnormal fluid accumulation is present around the lungs.",
+    "cause": "Pleural effusion can arise from infection, heart failure, or malignancy; its absence is reassuring.",
+    "precautions": [
+      "Maintain good hydration",
+      "Avoid deep\u2011sea diving without clearance",
+      "Seek care if sudden shortness of breath develops"
+    ],
+    "diet": [
+      "Adequate protein intake",
+      "Limit excessive salt",
+      "Consume vitamin\u2011C rich foods"
+    ],
+    "risks": [
+      "If effusion develops later, it may indicate disease progression",
+      "Potential respiratory compromise",
+      "Need for invasive drainage"
+    ],
+    "futureAnalysis": "Continued monitoring is advised; current status is normal.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "plainHeadline": "No fluid around the lungs"
+  },
+  {
+    "id": "4",
+    "parameter": "Pleura (Pneumothorax)",
+    "value": "No pneumothorax",
+    "normalRange": "Intact pleural layers without air in pleural space",
+    "status": "normal",
+    "explanation": "There is no collapsed lung or air leak detected.",
+    "cause": "Pneumothorax typically results from trauma, invasive procedures, or ruptured blebs; its absence is normal.",
+    "precautions": [
+      "Avoid high\u2011impact activities without medical clearance",
+      "Report sudden chest pain or breathlessness",
+      "Follow post\u2011procedure instructions"
+    ],
+    "diet": [
+      "Maintain balanced nutrition to support tissue health",
+      "Include calcium\u2011rich foods",
+      "Stay hydrated"
+    ],
+    "risks": [
+      "If a pneumothorax occurs later, it can cause respiratory distress",
+      "Potential need for chest tube placement",
+      "Risk of tension pneumothorax"
+    ],
+    "futureAnalysis": "No immediate concerns; continue routine care.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "plainHeadline": "No collapsed lung detected"
+  },
+  {
+    "id": "5",
+    "parameter": "Liver",
+    "value": "Unremarkable",
+    "normalRange": "Normal size, contour, and attenuation",
+    "status": "normal",
+    "explanation": "The liver appears normal without lesions or enlargement.",
+    "cause": "A normal liver indicates no detectable hepatic pathology on this CT.",
+    "precautions": [
+      "Avoid excessive alcohol",
+      "Maintain healthy weight",
+      "Limit hepatotoxic medications"
+    ],
+    "diet": [
+      "Eat plenty of leafy greens",
+      "Include lean protein sources",
+      "Limit saturated fats"
+    ],
+    "risks": [
+      "Undetected disease could develop if risk factors present",
+      "Potential future hepatic steatosis",
+      "Risk of liver injury from toxins"
+    ],
+    "futureAnalysis": "Routine surveillance as part of general health is sufficient.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "plainHeadline": "Liver looks normal"
+  },
+  {
+    "id": "6",
+    "parameter": "Adrenal Glands",
+    "value": "Unremarkable",
+    "normalRange": "Normal size and attenuation without masses",
+    "status": "normal",
+    "explanation": "No adrenal abnormalities such as nodules or enlargement are seen.",
+    "cause": "Normal appearance suggests no adrenal pathology detectable on this scan.",
+    "precautions": [
+      "Avoid unnecessary steroid use",
+      "Monitor blood pressure",
+      "Report unexplained weight changes"
+    ],
+    "diet": [
+      "Limit excessive caffeine",
+      "Maintain adequate potassium intake",
+      "Consume balanced meals"
+    ],
+    "risks": [
+      "Potential occult adrenal disease could emerge later",
+      "Risk of hypertension if adrenal function changes",
+      "Possible hormonal imbalance"
+    ],
+    "futureAnalysis": "No current concerns; routine follow\u2011up as indicated by overall health.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "plainHeadline": "Adrenal glands appear normal"
+  }
+]

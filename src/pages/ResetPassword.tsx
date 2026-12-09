@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Eye, EyeOff, Lock, AlertCircle, Loader2 } from 'lucide-react';
-import AnimatedBackground from '../components/AnimatedBackground';
+import PhotoSlideshow from '../components/PhotoSlideshow';
 
 function getTokenFromUrl(): string | null {
   const params = new URLSearchParams(window.location.search);
@@ -72,35 +72,49 @@ export default function ResetPassword() {
   };
 
   return (
-    <div className="min-h-screen relative flex flex-col items-center justify-center p-4">
-      <AnimatedBackground />
+    <div className="min-h-screen relative flex flex-col items-center justify-center p-4 font-body text-clinical-ink">
+      <PhotoSlideshow />
 
-      <div className="relative z-10 w-full max-w-md">
+      {/* Light overlay to keep text readable without going dark */}
+      <div className="fixed inset-0 pointer-events-none bg-clinical-surface/25" style={{ zIndex: 1 }} />
+
+      <div className="relative w-full max-w-md" style={{ zIndex: 2 }}>
         {/* Logo */}
         <div className="text-center mb-8">
-          <h1 className="text-2xl font-light text-white">
-            Kritrima <span className="font-semibold bg-gradient-to-r from-cyan-300 to-blue-400 bg-clip-text text-transparent">Buddhimattā</span>
+          <h1 className="text-2xl font-display font-bold text-clinical-ink">
+            Kritrima{' '}
+            <span className="brand-gradient-text">
+              Buddhimattā
+            </span>
           </h1>
         </div>
 
-        <div className="rounded-2xl shadow-2xl w-full p-8" style={{ background: 'rgba(10,22,40,0.95)', border: '1px solid rgba(255,255,255,0.1)' }}>
-
+        {/* Card — white frosted-glass panel */}
+        <div
+          className="rounded-2xl shadow-2xl w-full p-8 bg-clinical-surface/90 border border-clinical-surface/60"
+          style={{
+            backdropFilter: 'blur(20px)',
+            WebkitBackdropFilter: 'blur(20px)',
+          }}
+        >
           {/* Form state */}
           {pageState === 'form' && (
             <>
               <div className="flex items-center gap-3 mb-6">
-                <div className="w-10 h-10 rounded-xl flex items-center justify-center" style={{ background: 'rgba(6,182,212,0.15)' }}>
-                  <Lock className="w-5 h-5 text-cyan-400" />
+                <div
+                  className="w-10 h-10 rounded-xl flex items-center justify-center bg-clinical-primary/10 border border-clinical-primary/20"
+                >
+                  <Lock className="w-5 h-5 text-clinical-primary" />
                 </div>
                 <div>
-                  <h2 className="text-lg font-semibold text-white">Choose a new password</h2>
-                  <p className="text-xs text-gray-400">Must be at least 6 characters</p>
+                  <h2 className="text-lg font-display font-bold text-clinical-ink">Choose a new password</h2>
+                  <p className="text-xs text-clinical-muted">Must be at least 6 characters</p>
                 </div>
               </div>
 
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div>
-                  <label className="block text-sm font-medium text-gray-300 mb-1">New password</label>
+                  <label className="block text-sm font-medium text-clinical-muted mb-1">New password</label>
                   <div className="relative">
                     <input
                       data-testid="input-new-password"
@@ -108,23 +122,22 @@ export default function ResetPassword() {
                       value={password}
                       onChange={(e) => { setPassword(e.target.value); setFieldErrors(p => ({ ...p, password: undefined })); }}
                       placeholder="Minimum 6 characters"
-                      className={`w-full px-4 py-3 pr-11 rounded-xl text-sm text-white placeholder-gray-600 focus:outline-none focus:ring-2 ${fieldErrors.password ? 'focus:ring-red-500/40' : 'focus:ring-cyan-500/40'}`}
-                      style={{ background: 'rgba(255,255,255,0.06)', border: `1px solid ${fieldErrors.password ? 'rgba(239,68,68,0.5)' : 'rgba(255,255,255,0.12)'}` }}
+                      className={`w-full px-4 py-3 pr-11 rounded-xl border text-sm text-clinical-ink placeholder-clinical-slate bg-clinical-surface focus:outline-none focus:ring-2 ${fieldErrors.password ? 'border-clinical-urgent/50 focus:ring-clinical-urgent/40' : 'border-clinical-border-strong focus:ring-clinical-primary/40'}`}
                       autoFocus
                     />
                     <button
                       type="button"
                       onClick={() => setShowPassword(!showPassword)}
-                      className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 hover:text-gray-300"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 text-clinical-slate hover:text-clinical-muted"
                     >
                       {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                     </button>
                   </div>
-                  {fieldErrors.password && <p className="mt-1 text-xs text-red-400">{fieldErrors.password}</p>}
+                  {fieldErrors.password && <p className="mt-1 text-xs text-clinical-urgent-deep">{fieldErrors.password}</p>}
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-gray-300 mb-1">Confirm new password</label>
+                  <label className="block text-sm font-medium text-clinical-muted mb-1">Confirm new password</label>
                   <div className="relative">
                     <input
                       data-testid="input-confirm-new-password"
@@ -132,26 +145,24 @@ export default function ResetPassword() {
                       value={confirm}
                       onChange={(e) => { setConfirm(e.target.value); setFieldErrors(p => ({ ...p, confirm: undefined })); }}
                       placeholder="Re-enter new password"
-                      className={`w-full px-4 py-3 pr-11 rounded-xl text-sm text-white placeholder-gray-600 focus:outline-none focus:ring-2 ${fieldErrors.confirm ? 'focus:ring-red-500/40' : 'focus:ring-cyan-500/40'}`}
-                      style={{ background: 'rgba(255,255,255,0.06)', border: `1px solid ${fieldErrors.confirm ? 'rgba(239,68,68,0.5)' : 'rgba(255,255,255,0.12)'}` }}
+                      className={`w-full px-4 py-3 pr-11 rounded-xl border text-sm text-clinical-ink placeholder-clinical-slate bg-clinical-surface focus:outline-none focus:ring-2 ${fieldErrors.confirm ? 'border-clinical-urgent/50 focus:ring-clinical-urgent/40' : 'border-clinical-border-strong focus:ring-clinical-primary/40'}`}
                     />
                     <button
                       type="button"
                       onClick={() => setShowConfirm(!showConfirm)}
-                      className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 hover:text-gray-300"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 text-clinical-slate hover:text-clinical-muted"
                     >
                       {showConfirm ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                     </button>
                   </div>
-                  {fieldErrors.confirm && <p className="mt-1 text-xs text-red-400">{fieldErrors.confirm}</p>}
+                  {fieldErrors.confirm && <p className="mt-1 text-xs text-clinical-urgent-deep">{fieldErrors.confirm}</p>}
                 </div>
 
                 <button
                   data-testid="button-reset-password-submit"
                   type="submit"
                   disabled={submitting}
-                  className="w-full py-3 text-white rounded-xl text-sm font-semibold disabled:opacity-60 transition-all hover:scale-[1.02] flex items-center justify-center gap-2"
-                  style={{ background: 'linear-gradient(135deg, #06b6d4, #6366f1)', boxShadow: '0 0 20px rgba(6,182,212,0.2)' }}
+                  className="w-full py-3 text-white rounded-xl text-sm font-semibold disabled:opacity-60 transition-all hover:scale-[1.02] flex items-center justify-center gap-2 bg-clinical-primary-deep hover:bg-clinical-primary shadow-lg shadow-clinical-primary/30"
                 >
                   {submitting ? (
                     <><Loader2 className="w-4 h-4 animate-spin" /> Resetting…</>
@@ -166,16 +177,17 @@ export default function ResetPassword() {
           {/* Error state */}
           {pageState === 'error' && (
             <div className="text-center py-4">
-              <div className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4" style={{ background: 'rgba(239,68,68,0.12)' }}>
-                <AlertCircle className="w-8 h-8 text-red-400" />
+              <div
+                className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 bg-clinical-urgent/10 border border-clinical-urgent/20"
+              >
+                <AlertCircle className="w-8 h-8 text-clinical-urgent-deep" />
               </div>
-              <h2 className="text-xl font-semibold text-white mb-2">Link not valid</h2>
-              <p className="text-sm text-gray-400 mb-6">{errorMsg}</p>
+              <h2 className="text-xl font-display font-bold text-clinical-ink mb-2">Link not valid</h2>
+              <p className="text-sm text-clinical-muted mb-6">{errorMsg}</p>
               <button
                 data-testid="button-request-new-link"
                 onClick={goHome}
-                className="w-full py-3 rounded-xl text-sm font-medium text-gray-300 hover:text-white transition-colors"
-                style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.12)' }}
+                className="w-full py-3 rounded-xl border border-clinical-border-strong text-sm font-medium text-clinical-muted hover:text-clinical-ink bg-clinical-surface hover:bg-clinical-bg transition-colors"
               >
                 Request a new link
               </button>

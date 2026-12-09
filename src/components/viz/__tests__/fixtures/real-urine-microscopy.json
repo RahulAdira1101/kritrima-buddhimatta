@@ -1,0 +1,336 @@
+[
+  {
+    "id": "1",
+    "parameter": "Urine Colour",
+    "value": "Pale Yellow",
+    "normalRange": "Pale Yellow",
+    "status": "normal",
+    "explanation": "Urine colour is within the expected pale yellow range, indicating normal hydration.",
+    "cause": "Normal urine colour results from typical concentration of urochrome pigments.",
+    "precautions": [
+      "Maintain adequate fluid intake",
+      "Avoid excessive caffeine",
+      "Monitor for sudden colour changes"
+    ],
+    "diet": [
+      "Drink water regularly",
+      "Include fruits with high water content",
+      "Limit dehydrating drinks"
+    ],
+    "risks": [
+      "Dehydration if fluid intake drops",
+      "Potential kidney stone formation",
+      "Urinary tract irritation"
+    ],
+    "futureAnalysis": "Continue current hydration habits. No further action needed unless colour changes.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "plainHeadline": "Your urine appears pale yellow"
+  },
+  {
+    "id": "2",
+    "parameter": "Urine Appearance",
+    "value": "Clear",
+    "normalRange": "Clear",
+    "status": "normal",
+    "explanation": "Clear urine indicates no turbidity, suggesting absence of significant infection or debris.",
+    "cause": "Clear appearance reflects normal filtration and lack of particulate matter.",
+    "precautions": [
+      "Stay hydrated",
+      "Avoid urinary irritants",
+      "Seek care if cloudiness develops"
+    ],
+    "diet": [
+      "Water-rich foods",
+      "Limit high-salt meals",
+      "Consume balanced diet"
+    ],
+    "risks": [
+      "Potential infection if appearance changes",
+      "Kidney stone risk",
+      "Urinary obstruction"
+    ],
+    "futureAnalysis": "Maintain current fluid intake. Reassess if appearance becomes cloudy.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "plainHeadline": "Urine looks clear"
+  },
+  {
+    "id": "3",
+    "parameter": "Urine pH",
+    "value": "6.0",
+    "normalRange": "4.5-8.0",
+    "status": "normal",
+    "explanation": "The urine pH is within the normal acidic\u2011neutral range.",
+    "cause": "pH reflects normal metabolic balance and diet.",
+    "precautions": [
+      "Avoid excessive acidic foods",
+      "Monitor for urinary symptoms",
+      "Maintain balanced diet"
+    ],
+    "diet": [
+      "Include moderate fruits and vegetables",
+      "Limit excessive meat intake",
+      "Stay hydrated"
+    ],
+    "risks": [
+      "Acidic urine may increase stone risk",
+      "Alkaline shifts can affect infection risk",
+      "pH extremes can irritate bladder"
+    ],
+    "futureAnalysis": "No change needed. Periodic monitoring is sufficient.",
+    "severityTag": "optimal",
+    "band": "normal"
+  },
+  {
+    "id": "4",
+    "parameter": "Specific Gravity",
+    "value": "1.020",
+    "normalRange": "1.005-1.030",
+    "status": "normal",
+    "explanation": "Specific gravity is within normal limits, indicating appropriate urine concentration.",
+    "cause": "Reflects normal kidney concentrating ability.",
+    "precautions": [
+      "Maintain regular fluid intake",
+      "Avoid diuretics without medical advice",
+      "Monitor for dehydration signs"
+    ],
+    "diet": [
+      "Balanced fluid intake",
+      "Limit excessive caffeine",
+      "Include electrolytes if needed"
+    ],
+    "risks": [
+      "Dehydration can raise specific gravity",
+      "Overhydration can lower it excessively",
+      "Kidney dysfunction may alter values"
+    ],
+    "futureAnalysis": "Continue current hydration. Re\u2011evaluate if symptoms of fluid imbalance appear.",
+    "severityTag": "optimal",
+    "band": "normal"
+  },
+  {
+    "id": "5",
+    "parameter": "Protein (Urine)",
+    "value": "Nil",
+    "normalRange": "Nil",
+    "status": "normal",
+    "explanation": "No protein detected, indicating normal glomerular filtration.",
+    "cause": "Healthy kidneys prevent protein leakage into urine.",
+    "precautions": [
+      "Control blood pressure",
+      "Avoid excessive protein supplements",
+      "Regular check\u2011ups if at risk"
+    ],
+    "diet": [
+      "Balanced protein intake",
+      "Limit high\u2011salt foods",
+      "Include antioxidant\u2011rich foods"
+    ],
+    "risks": [
+      "Undetected proteinuria can signal kidney disease",
+      "Hypertension may cause future protein loss",
+      "Diabetes can affect kidneys"
+    ],
+    "futureAnalysis": "No immediate concerns. Periodic screening recommended for at\u2011risk individuals.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "plainHeadline": "No protein detected in urine"
+  },
+  {
+    "id": "6",
+    "parameter": "Glucose (Urine)",
+    "value": "Nil",
+    "normalRange": "Nil",
+    "status": "normal",
+    "explanation": "Absence of glucose suggests normal blood sugar control and renal reabsorption.",
+    "cause": "Kidneys reabsorb all filtered glucose under normal glycemic conditions.",
+    "precautions": [
+      "Monitor blood sugar if diabetic",
+      "Maintain healthy diet",
+      "Regular physical activity"
+    ],
+    "diet": [
+      "Low simple sugars",
+      "High fiber foods",
+      "Controlled carbohydrate portions"
+    ],
+    "risks": [
+      "Undiagnosed diabetes may later cause glucosuria",
+      "High sugar intake can affect kidney health",
+      "Obesity increases risk"
+    ],
+    "futureAnalysis": "Continue current lifestyle. Re\u2011test if symptoms of hyperglycemia appear.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "plainHeadline": "No abnormal glucose detected in urine"
+  },
+  {
+    "id": "7",
+    "parameter": "Pus Cells",
+    "value": "12-15 /hpf",
+    "normalRange": "0-5 /hpf",
+    "status": "warning",
+    "explanation": "Elevated pus cells indicate possible urinary tract infection or inflammation.",
+    "cause": "Bacterial infection or irritation of the urinary tract leads to white blood cell migration.",
+    "precautions": [
+      "Increase fluid intake",
+      "Complete any prescribed antibiotics",
+      "Monitor for fever or dysuria"
+    ],
+    "diet": [
+      "Cranberry juice (unsweetened)",
+      "Probiotic\u2011rich foods",
+      "Avoid irritants like spicy foods"
+    ],
+    "risks": [
+      "Progression to pyelonephritis",
+      "Kidney scarring",
+      "Sepsis if untreated"
+    ],
+    "futureAnalysis": "Follow up with clinician for culture and treatment. Repeat urinalysis after therapy.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "8",
+    "parameter": "Epithelial Cells",
+    "value": "2-4 /hpf",
+    "normalRange": "0-5 /hpf",
+    "status": "normal",
+    "explanation": "Epithelial cell count is within normal limits, reflecting normal shedding of urinary tract lining.",
+    "cause": "Normal desquamation of urothelial cells.",
+    "precautions": [
+      "Maintain hydration",
+      "Avoid harsh chemicals in genital area",
+      "Seek care if symptoms develop"
+    ],
+    "diet": [
+      "Adequate water",
+      "Balanced diet",
+      "Limit excessive salt"
+    ],
+    "risks": [
+      "Increased cells may signal infection",
+      "Contamination can affect results",
+      "Underlying pathology if markedly elevated"
+    ],
+    "futureAnalysis": "No action needed now. Reassess if urinary symptoms arise.",
+    "severityTag": "average",
+    "band": "normal"
+  },
+  {
+    "id": "9",
+    "parameter": "RBC (Urine)",
+    "value": "1-2 /hpf",
+    "normalRange": "0-2 /hpf",
+    "status": "normal",
+    "explanation": "Red blood cell count is at the upper edge of normal, indicating no significant hematuria.",
+    "cause": "Mild microscopic bleeding can occur from minor irritation.",
+    "precautions": [
+      "Avoid trauma to urinary tract",
+      "Stay hydrated",
+      "Monitor for visible blood"
+    ],
+    "diet": [
+      "Hydrating fluids",
+      "Limit oxalate\u2011rich foods if stones suspected",
+      "Balanced nutrition"
+    ],
+    "risks": [
+      "Undetected stones or infection may raise RBCs",
+      "Kidney disease progression",
+      "Bladder pathology"
+    ],
+    "futureAnalysis": "Continue routine monitoring. Investigate if RBCs increase or become visible.",
+    "severityTag": "optimal",
+    "band": "normal"
+  },
+  {
+    "id": "10",
+    "parameter": "Uric Acid Crystals",
+    "value": "Occasional",
+    "normalRange": "Absent",
+    "status": "warning",
+    "explanation": "Presence of occasional uric acid crystals suggests a tendency toward stone formation. This kind of result is commonly a pre-analytical artifact from how the sample was handled, rather than a real-time finding about the patient.",
+    "cause": "High uric acid concentration in urine, often from diet or metabolic factors, precipitates crystal formation.",
+    "precautions": [
+      "Increase fluid intake",
+      "Limit purine\u2011rich foods",
+      "Monitor for flank pain"
+    ],
+    "diet": [
+      "Reduce red meat and organ meats",
+      "Limit seafood",
+      "Include low\u2011purine vegetables"
+    ],
+    "risks": [
+      "Uric acid kidney stones",
+      "Obstructive uropathy",
+      "Potential renal impairment"
+    ],
+    "futureAnalysis": "Dietary modification and hydration are advised. Repeat analysis if symptoms develop.",
+    "severityTag": "average",
+    "band": "monitor",
+    "contextNote": "This kind of result is commonly a pre-analytical artifact from how the sample was handled, rather than a real-time finding about the patient.",
+    "likelyArtifact": true,
+    "plainHeadline": "Occasional uric acid crystals found"
+  },
+  {
+    "id": "11",
+    "parameter": "Triple Phosphate Crystals",
+    "value": "Nil",
+    "normalRange": "Nil",
+    "status": "normal",
+    "explanation": "No triple phosphate crystals detected, indicating low risk for this type of stone.",
+    "cause": "Normal urinary pH and calcium/phosphate balance prevent formation.",
+    "precautions": [
+      "Maintain balanced diet",
+      "Stay hydrated",
+      "Regular check\u2011ups if at risk"
+    ],
+    "diet": [
+      "Adequate calcium intake",
+      "Limit excessive vitamin D supplements",
+      "Balanced electrolytes"
+    ],
+    "risks": [
+      "Potential stone formation if diet changes",
+      "Metabolic disturbances",
+      "Kidney complications"
+    ],
+    "futureAnalysis": "No immediate concerns. Continue routine monitoring.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "likelyArtifact": true,
+    "plainHeadline": "No Triple Phosphate Crystals Detected"
+  },
+  {
+    "id": "12",
+    "parameter": "Bacteria",
+    "value": "Few",
+    "normalRange": "Nil to Occasional",
+    "status": "normal",
+    "explanation": "Few bacteria are within the expected occasional range and not indicative of infection.",
+    "cause": "Normal urinary flora or minimal contamination during collection.",
+    "precautions": [
+      "Collect midstream clean\u2011catch samples",
+      "Maintain personal hygiene",
+      "Seek care if symptoms appear"
+    ],
+    "diet": [
+      "Hydrating fluids",
+      "Probiotic foods",
+      "Avoid excessive sugar"
+    ],
+    "risks": [
+      "Potential infection if bacterial load increases",
+      "Sample contamination leading to false positives",
+      "Underlying pathology if symptomatic"
+    ],
+    "futureAnalysis": "No treatment needed now. Re\u2011evaluate if urinary symptoms develop.",
+    "severityTag": "optimal",
+    "band": "normal",
+    "plainHeadline": "A small number of bacteria present"
+  }
+]

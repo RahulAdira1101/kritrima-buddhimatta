@@ -5,6 +5,14 @@ const pdfjs = pdfjsLib as any;
 // PDF.js configuration - worker path
 const WORKER_SRC = '/pdf.worker.min.mjs';
 
+// pdf.js only reads the worker location from GlobalWorkerOptions.workerSrc —
+// passing `workerSrc` inside getDocument()'s options object (as this file
+// used to do below) is silently ignored, which is why PDF processing failed
+// with "No GlobalWorkerOptions.workerSrc specified."
+if (typeof window !== 'undefined' && pdfjsLib.GlobalWorkerOptions) {
+  pdfjsLib.GlobalWorkerOptions.workerSrc = WORKER_SRC;
+}
+
 export interface ExtractedPdfData {
   text: string;
   numPages: number;
@@ -16,8 +24,7 @@ export async function extractTextFromPdf(file: File): Promise<ExtractedPdfData> 
   try {
     const arrayBuffer = await file.arrayBuffer();
     const loadingTask = pdfjs.getDocument({
-      data: arrayBuffer,
-      workerSrc: WORKER_SRC
+      data: arrayBuffer
     });
     const pdf = await loadingTask.promise;
 
@@ -67,8 +74,7 @@ export async function convertPdfPageToImage(file: File, pageNumber: number = 1, 
     if (!pdfDocument) {
       const arrayBuffer = await file.arrayBuffer();
       const loadingTask = pdfjs.getDocument({
-        data: arrayBuffer,
-        workerSrc: WORKER_SRC
+        data: arrayBuffer
       });
       pdfDocument = await loadingTask.promise;
     }
@@ -112,7 +118,6 @@ export async function convertAllPdfPagesToImages(file: File): Promise<File[]> {
     const arrayBuffer = await file.arrayBuffer();
     const loadingTask = pdfjs.getDocument({
       data: arrayBuffer,
-      workerSrc: WORKER_SRC,
       useWorkerFetch: false,
       isEvalSupported: false,
       useSystemFonts: true

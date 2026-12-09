@@ -1,3 +1,5 @@
+import { ensureProcessingConsent } from '../privacy/client';
+
 export interface UploadResult {
   success: boolean;
   fileUrl?: string;
@@ -7,6 +9,7 @@ export interface UploadResult {
 
 export async function uploadFileToStorage(file: File): Promise<UploadResult> {
   try {
+    await ensureProcessingConsent();
     const formData = new FormData();
     formData.append("file", file);
 
@@ -28,8 +31,16 @@ export async function uploadFileToStorage(file: File): Promise<UploadResult> {
   }
 }
 
-export async function deleteFileFromStorage(_filePath: string): Promise<boolean> {
-  return true;
+export async function deleteFileFromStorage(filePath: string): Promise<boolean> {
+  try {
+    const response = await fetch(`/api/files/${filePath}`, {
+      method: "DELETE",
+    });
+    return response.ok;
+  } catch (error) {
+    console.error("Error deleting file:", error);
+    return false;
+  }
 }
 
 export async function getFileFromStorage(_filePath: string): Promise<Blob | null> {

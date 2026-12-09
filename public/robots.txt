@@ -1,0 +1,13 @@
+# Kritrima Buddhimattā — https://base-44-kb.replit.app
+# The public marketing route is "/". Everything else is either an API, a
+# private surface, or a near-duplicate of the landing page, so it is kept out
+# of the crawl rather than left to be discovered and indexed by accident.
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /reset-password
+Disallow: /classic
+
+Sitemap: https://base-44-kb.replit.app/sitemap.xml

@@ -1,3 +1,250 @@
+/*
+ * Shared theme fonts. Loaded globally so every page — not just the landing
+ * page — has access to the brand faces: Georgia (display), Calibri (body) and
+ * Consolas (lab values), carried on Linux/Android by their metric-compatible
+ * substitutes Gelasio, Carlito and Inconsolata. See tailwind.config.js
+ * for the matching font-family tokens (font-display/font-serif/font-body/font-mono)
+ * and color tokens (concrete/deep/ink/soft/signal/signal-deep/poster/butter/oxblood).
+ */
+/* Both font families above are now loaded via <link rel="preload"/"stylesheet">
+ * tags in index.html instead of @import — @import can't be discovered by the
+ * browser's preloader until this whole stylesheet is fetched and parsed,
+ * which delays the font request and hurts LCP. Kept this comment so the
+ * fonts aren't "mysteriously" loaded from index.html when read here. */
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/*
+ * Shared "landing theme" presentational primitives.
+ * Reusable building blocks matching the landing page's hard-edged, bordered
+ * visual language, available for any component to opt into via plain
+ * Tailwind classes. Intended to be composed with the color/font tokens in
+ * tailwind.config.js (signal = primary CTA, poster = informational,
+ * butter = highlight, oxblood = alert/critical).
+ *
+ *   .theme-card         — bordered "card" surface with a hard drop-shadow on hover
+ *   .theme-eyebrow      — small uppercase mono label (section eyebrow)
+ *   .theme-btn          — base button: 2px solid border, square corners, hard shadow on hover
+ *   .theme-btn-primary  — primary CTA variant (signal green fill)
+ *   .theme-btn-secondary— secondary/ghost variant (transparent, ink border)
+ */
+.theme-card {
+  @apply border-2 transition-transform duration-150;
+  border-color: #0B1437;
+  background: #F5F7FB;
+}
+.theme-card:hover {
+  @apply -translate-x-0.5 -translate-y-0.5;
+  box-shadow: 4px 4px 0 #0B1437;
+}
+
+.theme-eyebrow {
+  @apply font-mono text-xs font-medium uppercase tracking-[0.22em] text-soft;
+}
+
+.theme-btn {
+  @apply inline-flex items-center justify-center rounded-none border-2
+    px-5 py-3 font-body text-sm font-semibold cursor-pointer transition-transform duration-150;
+  border-color: #0B1437;
+}
+.theme-btn:hover {
+  @apply -translate-x-0.5 -translate-y-0.5;
+  box-shadow: 4px 4px 0 #0B1437;
+}
+
+.theme-btn-primary {
+  @apply inline-flex items-center justify-center rounded-none border-2
+    px-5 py-3 font-body text-sm font-semibold
+    text-white cursor-pointer transition-transform duration-150;
+  /* White on Cobalt is the brand's sanctioned primary button; white on vivid
+     Emerald is ~2.5:1 and Emerald is reserved for "healthy" status anyway. */
+  border-color: #1153C0;
+  background: #1153C0;
+}
+.theme-btn-primary:hover {
+  @apply -translate-x-0.5 -translate-y-0.5;
+  box-shadow: 4px 4px 0 #0B1437;
+}
+
+.theme-btn-secondary {
+  @apply inline-flex items-center justify-center rounded-none border-2 bg-transparent
+    px-5 py-3 font-body text-sm font-semibold
+    text-ink cursor-pointer transition-transform duration-150;
+  border-color: #0B1437;
+}
+.theme-btn-secondary:hover {
+  @apply -translate-x-0.5 -translate-y-0.5;
+  box-shadow: 4px 4px 0 #0B1437;
+}
+
+/* Scoped modal treatment. Components opt in with .editorial-modal so that
+   legacy pages and visualizations retain their own presentation. */
+.editorial-modal {
+  --modal-surface: #F5F7FB;
+  --modal-deep: #EEF2FB;
+  --modal-ink: #0B1437;
+  --modal-soft: #5F6779;
+  --modal-signal: #10B981;
+  --modal-poster: #1153C0;
+  --modal-butter: #FDECC8;
+  --modal-oxblood: #C22C2C;
+  color: var(--modal-ink);
+  font-family: Calibri, Carlito, "Segoe UI", system-ui, sans-serif;
+}
+.editorial-modal-backdrop { background: rgb(11 20 55 / .76); backdrop-filter: blur(7px); }
+.editorial-modal-panel { background: var(--modal-surface); border: 2px solid var(--modal-ink); border-radius: 0; box-shadow: 9px 9px 0 var(--modal-signal); }
+.editorial-modal .modal-header { background: var(--modal-deep); border-bottom: 2px solid var(--modal-ink); }
+.editorial-modal .modal-title { font-family: Georgia, Gelasio, "Times New Roman", serif; font-weight: 700; letter-spacing: -.01em; }
+.editorial-modal .modal-kicker { font: 500 .68rem Consolas, Inconsolata, Menlo, monospace; letter-spacing: .16em; text-transform: uppercase; color: var(--modal-soft); }
+.editorial-modal .modal-close { border: 2px solid var(--modal-ink); border-radius: 0; color: var(--modal-ink); background: var(--modal-surface); }
+.editorial-modal .modal-close:hover { background: var(--modal-butter); }
+.editorial-modal .modal-card { border: 2px solid var(--modal-ink); border-radius: 0; background: var(--modal-surface); }
+.editorial-modal .modal-input { border: 2px solid var(--modal-ink); border-radius: 0; background: #fff; color: var(--modal-ink); }
+.editorial-modal .modal-input:focus { outline: 3px solid var(--modal-poster); outline-offset: 1px; box-shadow: none; }
+.editorial-modal .modal-primary { border: 2px solid #1153C0; border-radius: 0; background: #1153C0; color: #fff; font-weight: 700; }
+.editorial-modal .modal-primary:hover { background: #0E45A0; box-shadow: 3px 3px 0 var(--modal-ink); transform: translate(-1px, -1px); }
+.editorial-modal .modal-secondary { border: 2px solid var(--modal-ink); border-radius: 0; background: transparent; color: var(--modal-ink); font-weight: 700; }
+.editorial-modal .modal-secondary:hover { background: var(--modal-butter); box-shadow: 3px 3px 0 var(--modal-ink); transform: translate(-1px, -1px); }
+.editorial-modal .modal-note { border: 2px solid var(--modal-ink); border-radius: 0; background: var(--modal-butter); }
+.editorial-modal .modal-danger { border: 2px solid var(--modal-oxblood); border-radius: 0; background: #FDECEC; color: #C22C2C; }
+.editorial-modal .modal-success { border: 2px solid var(--modal-signal); border-radius: 0; background: #E7F7F0; color: #0A7D5A; }
+.editorial-modal .modal-info { border: 2px solid var(--modal-poster); border-radius: 0; background: #E4ECFB; color: #1153C0; }
+.editorial-modal .rounded-lg, .editorial-modal .rounded-xl, .editorial-modal .rounded-2xl, .editorial-modal .rounded-full { border-radius: 0; }
+.editorial-modal h1, .editorial-modal h2, .editorial-modal h3, .editorial-modal h4 { color: var(--modal-ink); }
+
+/*
+ * Clinical design system primitives — shared presentational building blocks
+ * for every post-login screen. Softer, rounder, and calmer than the landing
+ * page's hard-edged "editorial" theme: rounded corners, subtle shadows, thin
+ * borders, and a single trustworthy blue accent, with red reserved strictly
+ * for genuine medical urgency (see the clinical-* color tokens in
+ * tailwind.config.js).
+ *
+ *   .clinical-card          — rounded surface with a hairline border and soft shadow
+ *   .clinical-btn           — base button: rounded, no border, soft hover lift
+ *   .clinical-btn-primary   — primary CTA (clinical-primary fill)
+ *   .clinical-btn-secondary — secondary/outline variant
+ */
+.clinical-card {
+  @apply rounded-2xl border border-clinical-border bg-clinical-surface shadow-sm transition-shadow duration-150;
+}
+.clinical-card:hover {
+  @apply shadow-md;
+}
+
+.clinical-eyebrow {
+  @apply font-clinical text-xs font-semibold uppercase tracking-wide text-clinical-muted;
+}
+
+.clinical-btn {
+  @apply inline-flex items-center justify-center rounded-xl
+    px-5 py-2.5 font-clinical text-sm font-semibold cursor-pointer transition-all duration-150;
+}
+
+.clinical-btn-primary {
+  @apply clinical-btn text-white shadow-sm;
+  background: #1153C0;
+}
+.clinical-btn-primary:hover {
+  background: #0E45A0;
+  @apply shadow-md -translate-y-0.5;
+}
+
+.clinical-btn-secondary {
+  @apply clinical-btn bg-white text-clinical-ink border border-clinical-border-strong;
+}
+.clinical-btn-secondary:hover {
+  @apply bg-clinical-bg shadow-md -translate-y-0.5;
+}
+
+/* Scoped modal treatment for every post-login modal. Components opt in with
+   .clinical-modal so legacy/landing surfaces keep their own presentation. */
+.clinical-modal {
+  color: #0B1437;
+  font-family: Calibri, Carlito, "Segoe UI", system-ui, sans-serif;
+}
+.clinical-modal-backdrop { background: rgb(16 24 40 / .55); backdrop-filter: blur(4px); }
+.clinical-modal-panel { background: #ffffff; border: 1px solid #E2E6EE; border-radius: 1.25rem; box-shadow: 0 20px 45px -10px rgb(16 24 40 / .25); }
+.clinical-modal .modal-header { background: #F5F7FB; border-bottom: 1px solid #E2E6EE; border-radius: 1.25rem 1.25rem 0 0; }
+.clinical-modal .modal-title { font-family: Georgia, Gelasio, "Times New Roman", serif; font-weight: 700; letter-spacing: -0.01em; }
+.clinical-modal .modal-kicker { font: 600 .68rem Consolas, Inconsolata, Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; color: #5F6779; }
+.clinical-modal .modal-close { border: 1px solid #E2E6EE; border-radius: 0.75rem; color: #0B1437; background: #ffffff; }
+.clinical-modal .modal-close:hover { background: #F5F7FB; }
+.clinical-modal .modal-card { border: 1px solid #E2E6EE; border-radius: 1rem; background: #ffffff; }
+.clinical-modal .modal-input { border: 1px solid #C2C9D8; border-radius: 0.75rem; background: #fff; color: #0B1437; }
+.clinical-modal .modal-input:focus { outline: none; border-color: #1153C0; box-shadow: 0 0 0 3px rgb(17 83 192 / .18); }
+.clinical-modal .modal-primary { border: none; border-radius: 0.75rem; background: #1153C0; color: #fff; font-weight: 600; }
+.clinical-modal .modal-primary:hover { background: #0E45A0; box-shadow: 0 6px 16px -4px rgb(17 83 192 / .35); transform: translateY(-1px); }
+.clinical-modal .modal-secondary { border: 1px solid #C2C9D8; border-radius: 0.75rem; background: transparent; color: #0B1437; font-weight: 600; }
+.clinical-modal .modal-secondary:hover { background: #F5F7FB; }
+.clinical-modal .modal-note { border: 1px solid #E2E6EE; border-radius: 0.75rem; background: #F5F7FB; }
+.clinical-modal .modal-danger { border: 1px solid #FFD1D1; border-radius: 0.75rem; background: #FDECEC; color: #C22C2C; }
+.clinical-modal .modal-success { border: 1px solid #BFE3CD; border-radius: 0.75rem; background: #E7F7F0; color: #0A7D5A; }
+.clinical-modal .modal-info { border: 1px solid #C9D8F5; border-radius: 0.75rem; background: #E4ECFB; color: #1153C0; }
+.clinical-modal h1, .clinical-modal h2, .clinical-modal h3, .clinical-modal h4 { color: #0B1437; }
+
+@keyframes kenBurns {
+  from { transform: scale(1); }
+  to   { transform: scale(1.08); }
+}
+
+html, body {
+  background: #F5F7FB;
+}
+
+/* ── Brand gradient (KT AI Health Brand Guidelines v1.0, section 04) ────────
+ * The signature identity device, sampled from the logo mark: the raw, unread
+ * report (orange) resolving into clarity (cobalt). Identity moments only —
+ * logo lockups, covers, hero dividers, footer rules. It must never encode
+ * clinical meaning; the four-zone colors do that. Never flatten it to a
+ * single color, reverse its direction, or add a shadow/bevel to it. */
+.brand-gradient {
+  background-image: linear-gradient(90deg, #F87841 0%, #E24D66 27%, #B73794 52%, #7A2FC0 76%, #1153C0 100%);
+}
+.brand-gradient-text {
+  background-image: linear-gradient(90deg, #F87841 0%, #E24D66 27%, #B73794 52%, #7A2FC0 76%, #1153C0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Fixed-height app shell (header → sidebar+content row → pinned footer).
+ * `h-screen` is 100vh, which on mobile ignores the browser's collapsing
+ * toolbars and can push the pinned footer under browser chrome; where the
+ * dynamic viewport unit is supported, use it instead. */
+@supports (height: 100dvh) {
+  .app-shell {
+    height: 100dvh;
+  }
+}
+
+/* Hero left panel: semi-opaque on desktop, more translucent on mobile so the photo shows through */
+.hero-left-panel {
+  background: rgba(255,255,255,0.91);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+@media (max-width: 1023px) {
+  .hero-left-panel {
+    background: rgba(255,255,255,0.78);
+  }
+}
+
+/* Visually hides a checkbox while keeping it focusable and operable by
+   keyboard and assistive technology. Do not swap this for `display:none` or
+   `visibility:hidden` — those remove the control from the tab order, which is
+   exactly the barrier this replaces. A focus ring is drawn by the wrapping
+   label via `focus-within`. */
+.sr-only-focusable-checkbox {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

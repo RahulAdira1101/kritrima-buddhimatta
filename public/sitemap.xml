@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Only the canonical public route is listed. /welcome and /experience are
+  aliases that permanently redirect here, so listing them would advertise
+  duplicates. Private and application routes are excluded deliberately.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://base-44-kb.replit.app/</loc>
+  </url>
+</urlset>

@@ -20,16 +20,19 @@ export default function StepIndicator({ steps, compact = false }: StepIndicatorP
           <div className="flex flex-col items-center">
             <div
               className={`
-                flex items-center justify-center rounded-full transition-all duration-300
+                flex items-center justify-center rounded-none border-2 border-ink transition-all duration-300
                 ${compact ? 'w-7 h-7' : 'w-9 h-9'}
                 ${
+                  /* White on vivid Emerald is ~2.5:1, so a completed step fills
+                     with the text-safe Emerald instead. Pending sits on white
+                     rather than Mist: Charcoal on Mist is 4.2:1. */
                   step.status === 'completed'
-                    ? 'bg-green-500 text-white'
+                    ? 'bg-signal-deep text-white'
                     : step.status === 'processing'
-                    ? 'bg-blue-500 text-white'
+                    ? 'bg-poster text-white'
                     : step.status === 'error'
-                    ? 'bg-red-500 text-white'
-                    : 'bg-gray-200 text-gray-400'
+                    ? 'bg-oxblood text-white'
+                    : 'bg-white text-soft'
                 }
               `}
             >
@@ -52,10 +55,10 @@ export default function StepIndicator({ steps, compact = false }: StepIndicatorP
                   ${compact ? 'h-6' : 'h-8'}
                   ${
                     step.status === 'completed'
-                      ? 'bg-green-500'
+                      ? 'bg-signal-deep'
                       : step.status === 'processing'
-                      ? 'bg-blue-500'
-                      : 'bg-gray-200'
+                      ? 'bg-poster'
+                      : 'bg-deep'
                   }
                 `}
               />
@@ -64,16 +67,16 @@ export default function StepIndicator({ steps, compact = false }: StepIndicatorP
           <div className="flex-1 pb-2">
             <div
               className={`
-                font-medium transition-colors duration-300
+                font-body font-medium transition-colors duration-300
                 ${compact ? 'text-sm' : 'text-base'}
                 ${
                   step.status === 'completed'
-                    ? 'text-green-700'
+                    ? 'text-signal-deep'
                     : step.status === 'processing'
-                    ? 'text-blue-700'
+                    ? 'text-poster'
                     : step.status === 'error'
-                    ? 'text-red-700'
-                    : 'text-gray-500'
+                    ? 'text-oxblood'
+                    : 'text-soft'
                 }
               `}
             >
@@ -82,7 +85,7 @@ export default function StepIndicator({ steps, compact = false }: StepIndicatorP
             {step.subLabel && (
               <div
                 className={`
-                  text-gray-600 mt-0.5
+                  text-soft mt-0.5
                   ${compact ? 'text-xs' : 'text-sm'}
                 `}
               >

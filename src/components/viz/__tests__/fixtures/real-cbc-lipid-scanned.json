@@ -1,0 +1,434 @@
+[
+  {
+    "id": "1",
+    "parameter": "Hemoglobin",
+    "value": "10.2 g/dL",
+    "normalRange": "13.0 - 17.0 g/dL",
+    "status": "warning",
+    "explanation": "Hemoglobin is below the normal range, indicating anemia.",
+    "cause": "Common causes include iron deficiency, chronic disease, or blood loss.",
+    "precautions": [
+      "Avoid excessive alcohol",
+      "Limit strenuous activity until evaluated",
+      "Monitor for fatigue"
+    ],
+    "diet": [
+      "Increase iron‑rich foods (red meat, lentils)",
+      "Consume vitamin C to enhance iron absorption",
+      "Limit tea/coffee with meals"
+    ],
+    "risks": [
+      "Reduced oxygen delivery to tissues",
+      "Heart strain",
+      "Worsening fatigue"
+    ],
+    "futureAnalysis": "Further work‑up for iron studies is recommended. Treatment can normalize levels.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "2",
+    "parameter": "Hematocrit",
+    "value": "33.5 %",
+    "normalRange": "40 - 50 %",
+    "status": "warning",
+    "explanation": "Hematocrit is low, consistent with the low hemoglobin and anemia.",
+    "cause": "May result from the same causes as low hemoglobin such as iron deficiency or chronic disease.",
+    "precautions": [
+      "Stay hydrated",
+      "Avoid high‑altitude exposure",
+      "Report any new bleeding"
+    ],
+    "diet": [
+      "Iron‑rich diet",
+      "Include folate sources (leafy greens)",
+      "Add B12‑rich foods (eggs, dairy)"
+    ],
+    "risks": [
+      "Dizziness or fainting",
+      "Reduced exercise tolerance",
+      "Potential cardiac stress"
+    ],
+    "futureAnalysis": "Monitoring hematocrit alongside hemoglobin will track response to therapy.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "3",
+    "parameter": "RBC Count",
+    "value": "4.1 million/cumm",
+    "normalRange": "4.5 - 5.5 million/cumm",
+    "status": "warning",
+    "explanation": "Red blood cell count is slightly below normal, supporting the anemia diagnosis.",
+    "cause": "Likely due to insufficient iron or chronic disease suppressing erythropoiesis.",
+    "precautions": [
+      "Avoid smoking",
+      "Limit exposure to toxins",
+      "Report any unexplained bruising"
+    ],
+    "diet": [
+      "Lean meats",
+      "Fortified cereals",
+      "Nuts and seeds"
+    ],
+    "risks": [
+      "Persistent fatigue",
+      "Impaired immune function",
+      "Potential need for transfusion if severe"
+    ],
+    "futureAnalysis": "RBC count should rise with appropriate supplementation and treatment.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "4",
+    "parameter": "MCV",
+    "value": "88.0 fL",
+    "normalRange": "83 - 101 fL",
+    "status": "normal",
+    "explanation": "Mean corpuscular volume is within normal limits, indicating normocytic red cells.",
+    "cause": "Normal cell size suggests early or mixed‑type anemia.",
+    "precautions": [
+      "Continue routine monitoring",
+      "Maintain balanced diet",
+      "Avoid unnecessary medications"
+    ],
+    "diet": [
+      "Balanced macronutrients",
+      "Adequate protein",
+      "Include whole grains"
+    ],
+    "risks": [
+      "If underlying cause worsens, MCV may shift",
+      "Potential progression to macro/microcytic anemia",
+      "Unaddressed anemia complications"
+    ],
+    "futureAnalysis": "Stable MCV supports current management; re‑evaluate if symptoms change.",
+    "severityTag": "optimal",
+    "band": "normal"
+  },
+  {
+    "id": "5",
+    "parameter": "MCH",
+    "value": "27.5 pg",
+    "normalRange": "27 - 32 pg",
+    "status": "normal",
+    "explanation": "Mean corpuscular hemoglobin is normal, indicating average hemoglobin per red cell is adequate.",
+    "cause": "Reflects that each cell carries a typical amount of hemoglobin despite lower cell numbers.",
+    "precautions": [
+      "Regular CBC follow‑up",
+      "Avoid iron‑blocking substances",
+      "Stay active"
+    ],
+    "diet": [
+      "Iron‑rich foods",
+      "Vitamin C sources",
+      "Limit high‑phosphate foods"
+    ],
+    "risks": [
+      "If iron deficiency worsens, MCH may drop",
+      "Potential development of microcytic anemia",
+      "Reduced oxygen transport"
+    ],
+    "futureAnalysis": "MCH is expected to remain normal with proper iron repletion.",
+    "severityTag": "normal",
+    "band": "normal"
+  },
+  {
+    "id": "6",
+    "parameter": "MCHC",
+    "value": "32.8 g/dL",
+    "normalRange": "32 - 35 g/dL",
+    "status": "normal",
+    "explanation": "Mean corpuscular hemoglobin concentration is within normal range, indicating normal hemoglobin concentration in red cells.",
+    "cause": "Consistent with normocytic, normochromic anemia pattern.",
+    "precautions": [
+      "Monitor for changes in color of urine",
+      "Avoid excessive diuretics",
+      "Report new symptoms promptly"
+    ],
+    "diet": [
+      "Balanced iron intake",
+      "Include leafy greens",
+      "Limit processed foods"
+    ],
+    "risks": [
+      "Potential shift to hypochromic anemia",
+      "Unaddressed deficiency may affect MCHC",
+      "Compromised tissue oxygenation"
+    ],
+    "futureAnalysis": "MCHC should stay stable if anemia cause is treated.",
+    "severityTag": "optimal",
+    "band": "normal"
+  },
+  {
+    "id": "7",
+    "parameter": "RDW-CV",
+    "value": "14.2 %",
+    "normalRange": "11.5 - 14.5 %",
+    "status": "normal",
+    "explanation": "Red cell distribution width is at the upper end of normal, indicating relatively uniform red cell sizes.",
+    "cause": "Early anemia often shows normal RDW; it may rise if multiple cell populations develop.",
+    "precautions": [
+      "Repeat CBC in 4‑6 weeks",
+      "Watch for new symptoms",
+      "Maintain iron supplementation"
+    ],
+    "diet": [
+      "Iron‑rich diet",
+      "Vitamin B12 sources",
+      "Avoid excessive calcium with iron meals"
+    ],
+    "risks": [
+      "If RDW rises, suggests mixed anemia",
+      "Potential underlying chronic disease",
+      "Delayed diagnosis of nutrient deficiency"
+    ],
+    "futureAnalysis": "Stable RDW supports a single‑cause anemia; re‑evaluate if it increases.",
+    "severityTag": "normal",
+    "band": "normal"
+  },
+  {
+    "id": "8",
+    "parameter": "WBC Count",
+    "value": "11,200 cells/cumm",
+    "normalRange": "4,000 - 11,000 cells/cumm",
+    "status": "warning",
+    "explanation": "White blood cell count is mildly elevated, suggesting possible infection or inflammation.",
+    "cause": "Common causes include acute infection, stress, or early inflammatory response.",
+    "precautions": [
+      "Monitor for fever or chills",
+      "Practice good hand hygiene",
+      "Avoid crowded places if symptomatic"
+    ],
+    "diet": [
+      "Increase antioxidant foods (berries, citrus)",
+      "Stay hydrated",
+      "Include probiotic‑rich foods"
+    ],
+    "risks": [
+      "Progression to overt infection",
+      "Potential development of leukocytosis complications",
+      "Masking of underlying disease"
+    ],
+    "futureAnalysis": "Repeat CBC if symptoms persist; treat underlying cause if identified.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "9",
+    "parameter": "Platelet Count",
+    "value": "165,000 /cumm",
+    "normalRange": "150,000 - 410,000 /cumm",
+    "status": "normal",
+    "explanation": "Platelet count is within normal limits, indicating adequate clotting potential.",
+    "cause": "Normal production and turnover of platelets.",
+    "precautions": [
+      "Avoid unnecessary NSAIDs",
+      "Report unusual bruising",
+      "Maintain regular check‑ups"
+    ],
+    "diet": [
+      "Vitamin K rich foods (leafy greens)",
+      "Omega‑3 fatty acids",
+      "Limit excessive alcohol"
+    ],
+    "risks": [
+      "If count drops, risk of bleeding",
+      "If rises, risk of thrombosis",
+      "Underlying marrow disorders"
+    ],
+    "futureAnalysis": "Platelet levels are expected to remain stable with no new hematologic issues.",
+    "severityTag": "average",
+    "band": "normal"
+  },
+  {
+    "id": "10",
+    "parameter": "MPV",
+    "value": "9.8 fL",
+    "normalRange": "7.5 - 11.5 fL",
+    "status": "normal",
+    "explanation": "Mean platelet volume is normal, indicating average platelet size is typical.",
+    "cause": "Reflects normal platelet production.",
+    "precautions": [
+      "Continue routine monitoring",
+      "Avoid trauma",
+      "Report prolonged bleeding"
+    ],
+    "diet": [
+      "Balanced diet with adequate B vitamins",
+      "Include lean protein",
+      "Limit high‑sugar snacks"
+    ],
+    "risks": [
+      "Changes may signal platelet activation disorders",
+      "Potential for clotting abnormalities",
+      "Underlying bone marrow disease"
+    ],
+    "futureAnalysis": "MPV should stay within range unless new hematologic condition arises.",
+    "severityTag": "optimal",
+    "band": "normal"
+  },
+  {
+    "id": "11",
+    "parameter": "Total Cholesterol",
+    "value": "228 mg/dL",
+    "normalRange": "< 200 mg/dL",
+    "status": "warning",
+    "explanation": "Total cholesterol is elevated, increasing cardiovascular risk.",
+    "cause": "Often due to diet high in saturated fats, sedentary lifestyle, or genetic predisposition.",
+    "precautions": [
+      "Schedule lipid follow‑up",
+      "Engage in regular aerobic exercise",
+      "Avoid smoking"
+    ],
+    "diet": [
+      "Increase soluble fiber (oats, beans)",
+      "Choose lean proteins",
+      "Limit red meat and full‑fat dairy"
+    ],
+    "risks": [
+      "Atherosclerosis development",
+      "Coronary artery disease",
+      "Potential stroke"
+    ],
+    "futureAnalysis": "Lifestyle changes and possible medication can lower levels; re‑check in 3 months.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "12",
+    "parameter": "Triglycerides",
+    "value": "178 mg/dL",
+    "normalRange": "< 150 mg/dL",
+    "status": "warning",
+    "explanation": "Triglycerides are mildly high, contributing to cardiovascular risk.",
+    "cause": "Excess calories, especially from sugars and alcohol, raise triglyceride levels.",
+    "precautions": [
+      "Limit alcohol intake",
+      "Increase physical activity",
+      "Monitor weight"
+    ],
+    "diet": [
+      "Reduce simple sugars",
+      "Eat omega‑3 rich fish",
+      "Choose whole grains over refined carbs"
+    ],
+    "risks": [
+      "Pancreatitis",
+      "Accelerated atherosclerosis",
+      "Metabolic syndrome"
+    ],
+    "futureAnalysis": "Improved diet and exercise often normalize triglycerides within weeks.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "13",
+    "parameter": "HDL Cholesterol",
+    "value": "38 mg/dL",
+    "normalRange": "> 40 mg/dL",
+    "status": "warning",
+    "explanation": "HDL (good cholesterol) is slightly low, reducing protective effect against heart disease.",
+    "cause": "Low HDL can result from sedentary lifestyle, smoking, or genetic factors.",
+    "precautions": [
+      "Start regular aerobic exercise",
+      "Quit smoking if applicable",
+      "Maintain healthy weight"
+    ],
+    "diet": [
+      "Include healthy fats (olive oil, nuts)",
+      "Add fatty fish",
+      "Avoid trans fats"
+    ],
+    "risks": [
+      "Higher risk of coronary artery disease",
+      "Potential for plaque buildup",
+      "Reduced reverse cholesterol transport"
+    ],
+    "futureAnalysis": "HDL often rises with exercise and dietary changes; re‑evaluate in 6 months.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "14",
+    "parameter": "LDL Cholesterol",
+    "value": "162 mg/dL",
+    "normalRange": "< 100 mg/dL",
+    "status": "warning",
+    "explanation": "LDL (bad cholesterol) is markedly elevated, a major risk factor for atherosclerosis.",
+    "cause": "Diet high in saturated/trans fats, genetics, or metabolic syndrome can raise LDL.",
+    "precautions": [
+      "Consider statin therapy after physician review",
+      "Increase physical activity",
+      "Avoid smoking"
+    ],
+    "diet": [
+      "Reduce saturated fat (butter, cheese)",
+      "Increase soluble fiber",
+      "Eat plant sterol‑enriched foods"
+    ],
+    "risks": [
+      "Coronary artery disease",
+      "Peripheral arterial disease",
+      "Potential heart attack"
+    ],
+    "futureAnalysis": "Pharmacologic and lifestyle interventions can significantly lower LDL; monitor regularly.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  },
+  {
+    "id": "15",
+    "parameter": "VLDL Cholesterol",
+    "value": "35.6 mg/dL",
+    "normalRange": "5 - 40 mg/dL",
+    "status": "normal",
+    "explanation": "VLDL is within normal limits, indicating triglyceride transport is not excessively high.",
+    "cause": "Reflects current balance of hepatic VLDL production.",
+    "precautions": [
+      "Maintain current diet and activity",
+      "Periodic lipid panel",
+      "Avoid excessive alcohol"
+    ],
+    "diet": [
+      "Balanced macronutrients",
+      "Limit sugary drinks",
+      "Include omega‑3 sources"
+    ],
+    "risks": [
+      "If VLDL rises, may signal worsening triglycerides",
+      "Potential for fatty liver",
+      "Increased cardiovascular risk"
+    ],
+    "futureAnalysis": "VLDL should stay stable if triglycerides are controlled.",
+    "severityTag": "average",
+    "band": "normal"
+  },
+  {
+    "id": "16",
+    "parameter": "Cholesterol/HDL Ratio",
+    "value": "6.0 ratio",
+    "normalRange": "< 5.0 ratio",
+    "status": "warning",
+    "explanation": "The ratio is elevated, indicating a higher proportion of bad cholesterol relative to good cholesterol.",
+    "cause": "Combination of high LDL and low HDL drives the ratio upward.",
+    "precautions": [
+      "Focus on raising HDL through exercise",
+      "Consider lipid‑lowering therapy",
+      "Regular cardiovascular risk assessment"
+    ],
+    "diet": [
+      "Increase soluble fiber",
+      "Add nuts and seeds",
+      "Limit processed foods"
+    ],
+    "risks": [
+      "Increased likelihood of heart disease",
+      "Potential for plaque formation",
+      "Higher stroke risk"
+    ],
+    "futureAnalysis": "Improving HDL and lowering LDL will reduce the ratio; follow‑up testing recommended.",
+    "severityTag": "below_line",
+    "band": "discuss"
+  }
+]

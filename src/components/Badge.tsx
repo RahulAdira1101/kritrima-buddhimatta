@@ -7,28 +7,33 @@ interface BadgeProps {
 
 const severityConfig = {
   optimal: {
-    bg: 'bg-emerald-100',
-    text: 'text-emerald-800',
+    bg: 'bg-clinical-normal/15',
+    text: 'text-clinical-normal-deep',
+    border: 'border-clinical-normal',
     label: 'Optimal'
   },
   normal: {
-    bg: 'bg-green-100',
-    text: 'text-green-800',
+    bg: 'bg-clinical-normal/10',
+    text: 'text-clinical-normal-deep',
+    border: 'border-clinical-normal',
     label: 'Normal'
   },
   average: {
-    bg: 'bg-blue-100',
-    text: 'text-blue-800',
+    bg: 'bg-clinical-primary/10',
+    text: 'text-clinical-primary',
+    border: 'border-clinical-primary',
     label: 'Average'
   },
   below_line: {
-    bg: 'bg-amber-100',
-    text: 'text-amber-800',
+    bg: 'bg-clinical-monitor/40',
+    text: 'text-clinical-ink',
+    border: 'border-clinical-ink',
     label: 'Below Line'
   },
   danger: {
-    bg: 'bg-red-100',
-    text: 'text-red-800',
+    bg: 'bg-clinical-urgent/10',
+    text: 'text-clinical-urgent-deep',
+    border: 'border-clinical-urgent',
     label: 'Danger'
   }
 };
@@ -37,7 +42,7 @@ export default function Badge({ variant, children }: BadgeProps) {
   const config = severityConfig[variant] || severityConfig.normal;
 
   return (
-    <span className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${config.bg} ${config.text}`}>
+    <span className={`inline-flex items-center px-2.5 py-1 rounded-full border font-clinical text-[11px] tracking-wide font-semibold ${config.bg} ${config.text} ${config.border}`}>
       {children || config.label}
     </span>
   );

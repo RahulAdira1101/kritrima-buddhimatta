@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1785255941685,
+      "tag": "0000_add_email_reminders_enabled",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1785653836627,
+      "tag": "0001_catch_up_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1787633073106,
+      "tag": "0002_rename_users_email_unique_constraint",
+      "breakpoints": true
+    }
+  ]
+}

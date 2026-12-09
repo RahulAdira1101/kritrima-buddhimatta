@@ -5,12 +5,19 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 5000,
+    strictPort: true,
     host: true,
     allowedHosts: true,
+    watch: {
+      // Internal tooling templates are not app source. Watching their
+      // tsconfig/index files triggers unnecessary full preview reloads.
+      ignored: ['**/.local/**'],
+    },
     proxy: {
       '/api': {
         target: 'http://localhost:3001',
-        changeOrigin: true,
+        // Preserve the browser-facing Host for the API's same-origin guard.
+        changeOrigin: false,
       }
     }
   },
@@ -22,6 +29,10 @@ export default defineConfig({
   build: {
     target: 'esnext',
     sourcemap: false,
-    outDir: 'dist'
+    outDir: 'dist',
+    // scripts/prerender/run.mjs reads this to find the landing chunk's CSS and
+    // JS, so the prerendered HTML can link them itself instead of waiting for
+    // the lazy import to discover them.
+    manifest: true
   }
 });
